@@ -1,0 +1,589 @@
+Link: https://www.rocscience.com/help/settle3/documentation/loads/add-excavation
+
+All Products
+Slope Stability
+Excavation Design
+Settlement & Foundation
+Licensing
+Pricing
+Academic Bundle
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Learning Resources
+User Guides
+RSInsight
+Hoek's Corner
+Training
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Program Downloads
+Install & Activate
+License Support
+Support Policy
+Get Support
+Webinars & Courses
+Rocscience International Conference 2025
+Company
+Careers
+Contact Us
+All User Guides
+Settle3 User Guide
+Overview
+Documentation
+Tutorials
+Verification & Theory
+Settle3 Overview
+Knowledge BaseTheoryModellingResults Interpretation and DisplaySettle3 FAQs
+Theory
+Modelling
+Results Interpretation and Display
+Settle3 FAQs
+General FeaturesFile OptionsFile OptionsKeyboard ShortcutsPreferencesPrinting and Page SetupSend by E-mailViewsPlan / 3D ViewPlan View3D ViewReport GeneratorChart ViewEntering GeometryEntering CoordinatesUndo VertexDrawing Arc SegmentsDrawing CirclesMirror and CloseView LimitsSnapGridUndo / RedoProject Summary
+File OptionsFile OptionsKeyboard ShortcutsPreferencesPrinting and Page SetupSend by E-mail
+File Options
+Keyboard Shortcuts
+Preferences
+Printing and Page Setup
+Send by E-mail
+ViewsPlan / 3D ViewPlan View3D ViewReport GeneratorChart View
+Plan / 3D View
+Plan View
+3D View
+Report Generator
+Chart View
+Entering GeometryEntering CoordinatesUndo VertexDrawing Arc SegmentsDrawing CirclesMirror and CloseView LimitsSnapGrid
+Entering Coordinates
+Undo Vertex
+Drawing Arc Segments
+Drawing Circles
+Mirror and Close
+View Limits
+Snap
+Grid
+Undo / Redo
+Project Summary
+Import / ExportImportImport DXFImport ImageImport Surface Point CloudExportExport DXFExport ImageExport Data to Excel
+ImportImport DXFImport ImageImport Surface Point Cloud
+Import DXF
+Import Image
+Import Surface Point Cloud
+ExportExport DXFExport ImageExport Data to Excel
+Export DXF
+Export Image
+Export Data to Excel
+Project SettingsProject Settings OverviewStress ComputationTime-Dependent ConsolidationUnitsStagesSoil ProfilesInterpolation MethodsGroundwaterCPT AnalysisLiquefactionAdvanced Settings
+Project Settings Overview
+Stress Computation
+Time-Dependent Consolidation
+Units
+Stages
+Soil Profiles
+Interpolation Methods
+Groundwater
+CPT Analysis
+Liquefaction
+Advanced Settings
+LoadsLoads OverviewAdd LoadAdd Rectangular LoadAdd Circular LoadAdd Polygonal LoadAdd EmbankmentAdd Embankment (Cross Section)Add Conical LoadAdd Fill LoadAdd Pre-LoadAdd ExcavationAdd ExcavationExcavations and GroundwaterEdit LoadEdit LoadsDelete LoadsMove LoadsCopy LoadsEdit CoordinatesEdit PropertiesLoads from SAFEï»¿ï»¿Multiple Load ImportExport Modulus of Subgrade Reactions
+Loads Overview
+Add LoadAdd Rectangular LoadAdd Circular LoadAdd Polygonal LoadAdd EmbankmentAdd Embankment (Cross Section)Add Conical LoadAdd Fill Load
+Add Rectangular Load
+Add Circular Load
+Add Polygonal Load
+Add Embankment
+Add Embankment (Cross Section)
+Add Conical Load
+Add Fill Load
+Add Pre-Load
+Add ExcavationAdd ExcavationExcavations and Groundwater
+Add Excavation
+Excavations and Groundwater
+Edit LoadEdit LoadsDelete LoadsMove LoadsCopy LoadsEdit CoordinatesEdit Properties
+Edit Loads
+Delete Loads
+Move Loads
+Copy Loads
+Edit Coordinates
+Edit Properties
+Loads from SAFEï»¿ï»¿Multiple Load ImportExport Modulus of Subgrade Reactions
+ï»¿ï»¿Multiple Load Import
+Export Modulus of Subgrade Reactions
+GroundwaterGroundwater OverviewPiezometric LinesWater GridsPore Water Pressure FunctionAdd Wick Drain RegionSoil Groundwater PropertiesDelete Wick Drain RegionAdd Hydroconsolidation RegionDelete Hydroconsolidation Region
+Groundwater Overview
+Piezometric Lines
+Water Grids
+Pore Water Pressure Function
+Add Wick Drain Region
+Soil Groundwater Properties
+Delete Wick Drain Region
+Add Hydroconsolidation Region
+Delete Hydroconsolidation Region
+Material PropertiesMaterial Properties OverviewSoil PropertiesSoil LayersGround ImprovementDynamic CompactionStone Column DrainageSoil Drainage ConditionsHydroconsolidation Properties
+Material Properties Overview
+Soil Properties
+Soil Layers
+Ground Improvement
+Dynamic Compaction
+Stone Column Drainage
+Soil Drainage Conditions
+Hydroconsolidation Properties
+Soil ProfilesBoreholes OverviewAdd BoreholeAdd Multiple BoreholesEdit BoreholeDelete BoreholeMove BoreholeBorehole EditorEdit Borehole CoordinatesNotes on Soil ProfilesSection CreatorImport from RSLogImport Surface Point Cloud
+Boreholes Overview
+Add Borehole
+Add Multiple Boreholes
+Edit Borehole
+Delete Borehole
+Move Borehole
+Borehole Editor
+Edit Borehole Coordinates
+Notes on Soil Profiles
+Section Creator
+Import from RSLog
+Import Surface Point Cloud
+CPT AnalysisCPT OverviewAdd CPT PointImporting CPT DataCPT Soil ClassificationCPT InterpretationCPT Analysis ResultsCPT Results DisplayViewing Multiple CPTsCPT Chart ControlsRapid CPT Data ImportCPT SimulationSimulated CPT Points & Empirical Settlement AnalysisCPT Simulation SettingsArea Simulation Settings
+CPT Overview
+Add CPT Point
+Importing CPT Data
+CPT Soil Classification
+CPT InterpretationCPT Analysis ResultsCPT Results DisplayViewing Multiple CPTsCPT Chart Controls
+CPT Analysis Results
+CPT Results Display
+Viewing Multiple CPTs
+CPT Chart Controls
+Rapid CPT Data Import
+CPT SimulationSimulated CPT Points & Empirical Settlement AnalysisCPT Simulation SettingsArea Simulation Settings
+Simulated CPT Points & Empirical Settlement Analysis
+CPT Simulation Settings
+Area Simulation Settings
+Field Point GridField Point Grid OverviewNote on Field Point GridsAuto Field Point GridAdd Field Point GridDelete Field Point GridGrid PropertiesNon-Horizontal Field Points
+Field Point Grid Overview
+Note on Field Point Grids
+Auto Field Point Grid
+Add Field Point Grid
+Delete Field Point Grid
+Grid Properties
+Non-Horizontal Field Points
+QueryQuery OverviewAdd Query PointAdd Query LineAdd Query PlaneMove QueryDelete QueryQuery PropertiesQuery Display OptionsGraph QueryExport Query ResultsGraph ToolsGraph LiquefactionTime PointDifferential SettlementIsosurface
+Query Overview
+Add Query Point
+Add Query Line
+Add Query Plane
+Move Query
+Delete Query
+Query Properties
+Query Display Options
+Graph Query
+Export Query Results
+Graph Tools
+Graph Liquefaction
+Time Point
+Differential Settlement
+Isosurface
+LiquefactionLiquefaction OverviewNote on Liquefaction AnalysisLiquefaction Input DataImporting Liquefaction Input DataLiquefaction Depth CorrectionAdvanced Liquefaction OptionsLiquefaction Options - SPTLiquefaction Options - CPTLiquefaction Options - VSTLiquefaction Analysis OptionsAnalysis Methods - SPTAnalysis Methods - CPTAnalysis Methods - VSTLiquefaction Results
+Liquefaction Overview
+Note on Liquefaction Analysis
+Liquefaction Input Data
+Importing Liquefaction Input Data
+Liquefaction Depth Correction
+Advanced Liquefaction OptionsLiquefaction Options - SPTLiquefaction Options - CPTLiquefaction Options - VST
+Liquefaction Options - SPT
+Liquefaction Options - CPT
+Liquefaction Options - VST
+Liquefaction Analysis OptionsAnalysis Methods - SPTAnalysis Methods - CPTAnalysis Methods - VST
+Analysis Methods - SPT
+Analysis Methods - CPT
+Analysis Methods - VST
+Liquefaction Results
+ComputeComputeAuto ComputeBatch Compute
+Compute
+Auto Compute
+Batch Compute
+Analysis ResultsAnalysis Results OverviewAnalysis DataModulus of Subgrade ReactionUndrained Shear StrengthUser DataUser DataDefine User DataEditing User DataDeleting User Data
+Analysis Results Overview
+Analysis Data
+Modulus of Subgrade Reaction
+Undrained Shear Strength
+User DataUser DataDefine User DataEditing User DataDeleting User Data
+User Data
+Define User Data
+Editing User Data
+Deleting User Data
+Empirical Methods
+Viewing and Display OptionsView Options OverviewSidebarContour LegendDepth ControlView ControlsView Control CubeStage TabsReference StageZoom and PanData TipsResize ViewsDisplay OptionsContour OptionsAnimateRotate 3D ViewZoom to PlaneLock to Field Point GridReset ViewRuler
+View Options Overview
+Sidebar
+Contour Legend
+Depth Control
+View Controls
+View Control Cube
+Stage Tabs
+Reference Stage
+Zoom and Pan
+Data Tips
+Resize Views
+Display Options
+Contour Options
+Animate
+Rotate 3D View
+Zoom to Plane
+Lock to Field Point Grid
+Reset View
+Ruler
+Drawing ToolsDrawing Tools OverviewAdd Drawing ToolsDimensioning ToolsText BoxSoil Properties TableLineArrowRectangleCirclePolylinePolygonPencilAxesMeasureContour LabelImageEdit Drawing ToolsEdit Tools OverviewMove / Re-sizeFormat ToolCopy ToolDelete ToolsTool VisibilityScale Image
+Drawing Tools Overview
+Add Drawing ToolsDimensioning ToolsText BoxSoil Properties TableLineArrowRectangleCirclePolylinePolygonPencilAxesMeasureContour LabelImage
+Dimensioning Tools
+Text Box
+Soil Properties Table
+Line
+Arrow
+Rectangle
+Circle
+Polyline
+Polygon
+Pencil
+Axes
+Measure
+Contour Label
+Image
+Edit Drawing ToolsEdit Tools OverviewMove / Re-sizeFormat ToolCopy ToolDelete ToolsTool VisibilityScale Image
+Edit Tools Overview
+Move / Re-size
+Format Tool
+Copy Tool
+Delete Tools
+Tool Visibility
+Scale Image
+ReferencesReferencesAcknowledgements
+References
+Acknowledgements
+Settle3 Overview
+Knowledge BaseTheoryModellingResults Interpretation and DisplaySettle3 FAQs
+Theory
+Modelling
+Results Interpretation and Display
+Settle3 FAQs
+General FeaturesFile OptionsFile OptionsKeyboard ShortcutsPreferencesPrinting and Page SetupSend by E-mailViewsPlan / 3D ViewPlan View3D ViewReport GeneratorChart ViewEntering GeometryEntering CoordinatesUndo VertexDrawing Arc SegmentsDrawing CirclesMirror and CloseView LimitsSnapGridUndo / RedoProject Summary
+File OptionsFile OptionsKeyboard ShortcutsPreferencesPrinting and Page SetupSend by E-mail
+File Options
+Keyboard Shortcuts
+Preferences
+Printing and Page Setup
+Send by E-mail
+ViewsPlan / 3D ViewPlan View3D ViewReport GeneratorChart View
+Plan / 3D View
+Plan View
+3D View
+Report Generator
+Chart View
+Entering GeometryEntering CoordinatesUndo VertexDrawing Arc SegmentsDrawing CirclesMirror and CloseView LimitsSnapGrid
+Entering Coordinates
+Undo Vertex
+Drawing Arc Segments
+Drawing Circles
+Mirror and Close
+View Limits
+Snap
+Grid
+Undo / Redo
+Project Summary
+Import / ExportImportImport DXFImport ImageImport Surface Point CloudExportExport DXFExport ImageExport Data to Excel
+ImportImport DXFImport ImageImport Surface Point Cloud
+Import DXF
+Import Image
+Import Surface Point Cloud
+ExportExport DXFExport ImageExport Data to Excel
+Export DXF
+Export Image
+Export Data to Excel
+Project SettingsProject Settings OverviewStress ComputationTime-Dependent ConsolidationUnitsStagesSoil ProfilesInterpolation MethodsGroundwaterCPT AnalysisLiquefactionAdvanced Settings
+Project Settings Overview
+Stress Computation
+Time-Dependent Consolidation
+Units
+Stages
+Soil Profiles
+Interpolation Methods
+Groundwater
+CPT Analysis
+Liquefaction
+Advanced Settings
+LoadsLoads OverviewAdd LoadAdd Rectangular LoadAdd Circular LoadAdd Polygonal LoadAdd EmbankmentAdd Embankment (Cross Section)Add Conical LoadAdd Fill LoadAdd Pre-LoadAdd ExcavationAdd ExcavationExcavations and GroundwaterEdit LoadEdit LoadsDelete LoadsMove LoadsCopy LoadsEdit CoordinatesEdit PropertiesLoads from SAFEï»¿ï»¿Multiple Load ImportExport Modulus of Subgrade Reactions
+Loads Overview
+Add LoadAdd Rectangular LoadAdd Circular LoadAdd Polygonal LoadAdd EmbankmentAdd Embankment (Cross Section)Add Conical LoadAdd Fill Load
+Add Rectangular Load
+Add Circular Load
+Add Polygonal Load
+Add Embankment
+Add Embankment (Cross Section)
+Add Conical Load
+Add Fill Load
+Add Pre-Load
+Add ExcavationAdd ExcavationExcavations and Groundwater
+Add Excavation
+Excavations and Groundwater
+Edit LoadEdit LoadsDelete LoadsMove LoadsCopy LoadsEdit CoordinatesEdit Properties
+Edit Loads
+Delete Loads
+Move Loads
+Copy Loads
+Edit Coordinates
+Edit Properties
+Loads from SAFEï»¿ï»¿Multiple Load ImportExport Modulus of Subgrade Reactions
+ï»¿ï»¿Multiple Load Import
+Export Modulus of Subgrade Reactions
+GroundwaterGroundwater OverviewPiezometric LinesWater GridsPore Water Pressure FunctionAdd Wick Drain RegionSoil Groundwater PropertiesDelete Wick Drain RegionAdd Hydroconsolidation RegionDelete Hydroconsolidation Region
+Groundwater Overview
+Piezometric Lines
+Water Grids
+Pore Water Pressure Function
+Add Wick Drain Region
+Soil Groundwater Properties
+Delete Wick Drain Region
+Add Hydroconsolidation Region
+Delete Hydroconsolidation Region
+Material PropertiesMaterial Properties OverviewSoil PropertiesSoil LayersGround ImprovementDynamic CompactionStone Column DrainageSoil Drainage ConditionsHydroconsolidation Properties
+Material Properties Overview
+Soil Properties
+Soil Layers
+Ground Improvement
+Dynamic Compaction
+Stone Column Drainage
+Soil Drainage Conditions
+Hydroconsolidation Properties
+Soil ProfilesBoreholes OverviewAdd BoreholeAdd Multiple BoreholesEdit BoreholeDelete BoreholeMove BoreholeBorehole EditorEdit Borehole CoordinatesNotes on Soil ProfilesSection CreatorImport from RSLogImport Surface Point Cloud
+Boreholes Overview
+Add Borehole
+Add Multiple Boreholes
+Edit Borehole
+Delete Borehole
+Move Borehole
+Borehole Editor
+Edit Borehole Coordinates
+Notes on Soil Profiles
+Section Creator
+Import from RSLog
+Import Surface Point Cloud
+CPT AnalysisCPT OverviewAdd CPT PointImporting CPT DataCPT Soil ClassificationCPT InterpretationCPT Analysis ResultsCPT Results DisplayViewing Multiple CPTsCPT Chart ControlsRapid CPT Data ImportCPT SimulationSimulated CPT Points & Empirical Settlement AnalysisCPT Simulation SettingsArea Simulation Settings
+CPT Overview
+Add CPT Point
+Importing CPT Data
+CPT Soil Classification
+CPT InterpretationCPT Analysis ResultsCPT Results DisplayViewing Multiple CPTsCPT Chart Controls
+CPT Analysis Results
+CPT Results Display
+Viewing Multiple CPTs
+CPT Chart Controls
+Rapid CPT Data Import
+CPT SimulationSimulated CPT Points & Empirical Settlement AnalysisCPT Simulation SettingsArea Simulation Settings
+Simulated CPT Points & Empirical Settlement Analysis
+CPT Simulation Settings
+Area Simulation Settings
+Field Point GridField Point Grid OverviewNote on Field Point GridsAuto Field Point GridAdd Field Point GridDelete Field Point GridGrid PropertiesNon-Horizontal Field Points
+Field Point Grid Overview
+Note on Field Point Grids
+Auto Field Point Grid
+Add Field Point Grid
+Delete Field Point Grid
+Grid Properties
+Non-Horizontal Field Points
+QueryQuery OverviewAdd Query PointAdd Query LineAdd Query PlaneMove QueryDelete QueryQuery PropertiesQuery Display OptionsGraph QueryExport Query ResultsGraph ToolsGraph LiquefactionTime PointDifferential SettlementIsosurface
+Query Overview
+Add Query Point
+Add Query Line
+Add Query Plane
+Move Query
+Delete Query
+Query Properties
+Query Display Options
+Graph Query
+Export Query Results
+Graph Tools
+Graph Liquefaction
+Time Point
+Differential Settlement
+Isosurface
+LiquefactionLiquefaction OverviewNote on Liquefaction AnalysisLiquefaction Input DataImporting Liquefaction Input DataLiquefaction Depth CorrectionAdvanced Liquefaction OptionsLiquefaction Options - SPTLiquefaction Options - CPTLiquefaction Options - VSTLiquefaction Analysis OptionsAnalysis Methods - SPTAnalysis Methods - CPTAnalysis Methods - VSTLiquefaction Results
+Liquefaction Overview
+Note on Liquefaction Analysis
+Liquefaction Input Data
+Importing Liquefaction Input Data
+Liquefaction Depth Correction
+Advanced Liquefaction OptionsLiquefaction Options - SPTLiquefaction Options - CPTLiquefaction Options - VST
+Liquefaction Options - SPT
+Liquefaction Options - CPT
+Liquefaction Options - VST
+Liquefaction Analysis OptionsAnalysis Methods - SPTAnalysis Methods - CPTAnalysis Methods - VST
+Analysis Methods - SPT
+Analysis Methods - CPT
+Analysis Methods - VST
+Liquefaction Results
+ComputeComputeAuto ComputeBatch Compute
+Compute
+Auto Compute
+Batch Compute
+Analysis ResultsAnalysis Results OverviewAnalysis DataModulus of Subgrade ReactionUndrained Shear StrengthUser DataUser DataDefine User DataEditing User DataDeleting User Data
+Analysis Results Overview
+Analysis Data
+Modulus of Subgrade Reaction
+Undrained Shear Strength
+User DataUser DataDefine User DataEditing User DataDeleting User Data
+User Data
+Define User Data
+Editing User Data
+Deleting User Data
+Empirical Methods
+Viewing and Display OptionsView Options OverviewSidebarContour LegendDepth ControlView ControlsView Control CubeStage TabsReference StageZoom and PanData TipsResize ViewsDisplay OptionsContour OptionsAnimateRotate 3D ViewZoom to PlaneLock to Field Point GridReset ViewRuler
+View Options Overview
+Sidebar
+Contour Legend
+Depth Control
+View Controls
+View Control Cube
+Stage Tabs
+Reference Stage
+Zoom and Pan
+Data Tips
+Resize Views
+Display Options
+Contour Options
+Animate
+Rotate 3D View
+Zoom to Plane
+Lock to Field Point Grid
+Reset View
+Ruler
+Drawing ToolsDrawing Tools OverviewAdd Drawing ToolsDimensioning ToolsText BoxSoil Properties TableLineArrowRectangleCirclePolylinePolygonPencilAxesMeasureContour LabelImageEdit Drawing ToolsEdit Tools OverviewMove / Re-sizeFormat ToolCopy ToolDelete ToolsTool VisibilityScale Image
+Drawing Tools Overview
+Add Drawing ToolsDimensioning ToolsText BoxSoil Properties TableLineArrowRectangleCirclePolylinePolygonPencilAxesMeasureContour LabelImage
+Dimensioning Tools
+Text Box
+Soil Properties Table
+Line
+Arrow
+Rectangle
+Circle
+Polyline
+Polygon
+Pencil
+Axes
+Measure
+Contour Label
+Image
+Edit Drawing ToolsEdit Tools OverviewMove / Re-sizeFormat ToolCopy ToolDelete ToolsTool VisibilityScale Image
+Edit Tools Overview
+Move / Re-size
+Format Tool
+Copy Tool
+Delete Tools
+Tool Visibility
+Scale Image
+ReferencesReferencesAcknowledgements
+References
+Acknowledgements
+Add Excavation
+Excavations can be defined with theAdd Excavationoption. An excavation is defined as a polygon in thePlan View, and represents the removal of material to a specified depth. Loading can be applied within excavations, and both loading and excavation (depth) can be staged.
+IMPORTANT NOTE:
+Excavations inSettle3are only intended to model the unloading effect of the removed material.
+The true 3-dimensional stress and displacement distribution due to excavation is NOT computed.
+The true 3-dimensional groundwater (pore pressure) distribution due to excavation is NOT computed. However, if the material is excavated below the water table, the water table is dropped locally within the excavation. See theExcavations and Groundwatertopic for more information.
+In most cases, it is expected that loading will be applied within excavations. Therefore the main purpose of defining an excavation inSettle3is to accurately model the net loading at some depth below ground surface within an excavated area.
+To add an excavation:
+SelectLoads >Excavation
+In the Plan View, enter the vertices of the excavation as described inEntering Coordinates.
+An excavation polygon must be closed. To close the excavation boundary, after all vertices are entered, right-click and selectClose, or you can typecand Enter in the prompt line. This automatically and correctly closes the polygon, and saves you the trouble of having to re-enter the first vertex to complete the boundary. If theSnapoption is activated, you can also close a polygon by snapping to the first vertex after all other vertices are entered.
+After the polygon is closed, you will see theDefine Excavationdialog. Enter the following information:
+Excavation Properties (depth/bottom elevation, staging information)
+Load Properties (magnitude, staging information)
+See below for details about the input parameters.
+When you are finished entering the excavation/load information, select OK. The excavation/load will be added to the model, and displayed in both the Plan View and 3D View.
+The parameters which define an excavation/load are described below.
+Excavation Properties
+The excavationDepth / Bottom Elevationmust be specified. The Depth is measured from the ground surface and is entered as a positive number.
+If your model uses multiplestages, theInstallation Stageof the excavation can be selected. See below for more information about staging.
+TheVariable optionenables you to define different elevations for each vertex, making it possible to create excavation with non-horizontal bases. Additionally, advanced staging allows for different excavation bases to be applied at each stage. Applying loads at the base of excavation will apply loads with different elevation at the vertices. Refer toAdd Polygonal Loadvariable elevation / depth for more information on loads.
+Loading Properties
+Loading can be applied within excavations, by selecting theAdd Load to Bottom of Excavationcheckbox in the Define Excavation dialog, and entering the load magnitude.
+This will automatically apply a uniform load over the entire area of the excavation, at the specified depth of the excavation.
+If your model uses multiplestages, theInstallation Stageof the load can be selected. See below for more information about staging.
+This is the recommended method of applying loading within an excavation, if you want to apply a uniform load to the entire area of the excavation.
+You can also apply loading within excavations using the Add Load options (e.g.Add Rectangular Load,Add Polygonal Load), and superimposing the load and excavation at the same depth. However, if you only need to apply a uniform load to an excavation, then it is simpler to use theAdd Load to Bottom of Excavationcheckbox, as described above.
+If you want to apply a variable (non-uniform) load within an excavation, or you want to apply a load to only part of the excavation area, then you must use the Add Load options (e.g.Add Rectangular Load,Add Polygonal Load), this cannot be done within the Define Excavation dialog. In this case, you must be careful to apply the load at the correct depth(s) / elevation(s).
+Excavation / Load Staging
+If your model uses multiplestages, the installation stage of the excavation and load can be specified. The excavation depth and/or load magnitude can be staged using the Advanced Staging option.
+Installation Stage
+If you wish to apply the excavation or load at a particular stage of a multi-stage model, then select theInstallation Stagefor the excavation and the load. The excavation and load can be applied at different stages.
+Advanced Staging
+For more complex excavation/load staging, theAdvanced Stagingoption allows you to stage the excavation depth and/or load magnitude. To use the Advanced Staging option:
+Select theAdvanced Stagingcheckbox. The dialog will expand, allowing you to enter the Excavation Depth and Load Factor (if applicable) for each stage.
+TheExcavation Depthcan be staged by entering the excavation depth at each stage. The depth is entered as a positive number.
+TheLoad Factoris a multiplying factor for the Load Magnitude, and is only applicable if you are applying a load within the excavation. For example:
+If you want to double the load magnitude at a given stage, enter Load Factor = 2 for that stage.
+If the load does not exist at a given stage, enter Load Factor = 0.
+If you want the original load magnitude, enter Load Factor = 1.
+If your excavation/load is staged, it is a good idea to select theStage Tabs, after adding the excavation to check that the excavation/load is applied at the correct stage(s), and that the magnitudes and depths are correct. If not, then edit the excavation properties, and make sure that the correct values are applied at the correct stages.
+Excavations and Groundwater
+For information on how pore water pressures are calculated when an excavation is added, see theExcavations and Groundwaterhelp topic.
+Excavations and Section Creator
+When you use an excavation with theSection Creator, the layers under the excavation needs to be consistent throughout the excavated region. For instance, if one of the vertices of the excavation has only 2 layers while the other vertex has has 3 layers, Settle3 will not be able to calculate the effective volume of soil weight removed.
+Unlock instant, expert engineering insights right now, 24/7 with RSInsight.
+Founded in 1996, Rocscience is a world leader in developing 2D and 3D software for civil, mining, and geotechnical engineers. As engineers ourselves, we know the importance of having reliable and easy-to-use software. Thatâs why we constantly develop and refine our programs to make expert solutions that work for you.
+Slope Stability
+Excavation Design
+Settlement & Foundation
+All Products
+Plans & Licenses
+Pricing Table
+Academic Bundle
+Free Trial
+Resources
+User Guides
+Hoek's Corner
+Training
+RocNews
+Program Downloads
+Install & Activate
+License Support
+Support Policy
+Get Support
+Company
+Careers
+Contact Us
+DIANA
+3GSM
+2Si

@@ -1,0 +1,590 @@
+Link: https://www.rocscience.com/help/settle3/documentation/loads/add-load/add-embankment
+
+All Products
+Slope Stability
+Excavation Design
+Settlement & Foundation
+Licensing
+Pricing
+Academic Bundle
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Learning Resources
+User Guides
+RSInsight
+Hoek's Corner
+Training
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Program Downloads
+Install & Activate
+License Support
+Support Policy
+Get Support
+Webinars & Courses
+Rocscience International Conference 2025
+Company
+Careers
+Contact Us
+All User Guides
+Settle3 User Guide
+Overview
+Documentation
+Tutorials
+Verification & Theory
+Settle3 Overview
+Knowledge BaseTheoryModellingResults Interpretation and DisplaySettle3 FAQs
+Theory
+Modelling
+Results Interpretation and Display
+Settle3 FAQs
+General FeaturesFile OptionsFile OptionsKeyboard ShortcutsPreferencesPrinting and Page SetupSend by E-mailViewsPlan / 3D ViewPlan View3D ViewReport GeneratorChart ViewEntering GeometryEntering CoordinatesUndo VertexDrawing Arc SegmentsDrawing CirclesMirror and CloseView LimitsSnapGridUndo / RedoProject Summary
+File OptionsFile OptionsKeyboard ShortcutsPreferencesPrinting and Page SetupSend by E-mail
+File Options
+Keyboard Shortcuts
+Preferences
+Printing and Page Setup
+Send by E-mail
+ViewsPlan / 3D ViewPlan View3D ViewReport GeneratorChart View
+Plan / 3D View
+Plan View
+3D View
+Report Generator
+Chart View
+Entering GeometryEntering CoordinatesUndo VertexDrawing Arc SegmentsDrawing CirclesMirror and CloseView LimitsSnapGrid
+Entering Coordinates
+Undo Vertex
+Drawing Arc Segments
+Drawing Circles
+Mirror and Close
+View Limits
+Snap
+Grid
+Undo / Redo
+Project Summary
+Import / ExportImportImport DXFImport ImageImport Surface Point CloudExportExport DXFExport ImageExport Data to Excel
+ImportImport DXFImport ImageImport Surface Point Cloud
+Import DXF
+Import Image
+Import Surface Point Cloud
+ExportExport DXFExport ImageExport Data to Excel
+Export DXF
+Export Image
+Export Data to Excel
+Project SettingsProject Settings OverviewStress ComputationTime-Dependent ConsolidationUnitsStagesSoil ProfilesInterpolation MethodsGroundwaterCPT AnalysisLiquefactionAdvanced Settings
+Project Settings Overview
+Stress Computation
+Time-Dependent Consolidation
+Units
+Stages
+Soil Profiles
+Interpolation Methods
+Groundwater
+CPT Analysis
+Liquefaction
+Advanced Settings
+LoadsLoads OverviewAdd LoadAdd Rectangular LoadAdd Circular LoadAdd Polygonal LoadAdd EmbankmentAdd Embankment (Cross Section)Add Conical LoadAdd Fill LoadAdd Pre-LoadAdd ExcavationAdd ExcavationExcavations and GroundwaterEdit LoadEdit LoadsDelete LoadsMove LoadsCopy LoadsEdit CoordinatesEdit PropertiesLoads from SAFEï»¿ï»¿Multiple Load ImportExport Modulus of Subgrade Reactions
+Loads Overview
+Add LoadAdd Rectangular LoadAdd Circular LoadAdd Polygonal LoadAdd EmbankmentAdd Embankment (Cross Section)Add Conical LoadAdd Fill Load
+Add Rectangular Load
+Add Circular Load
+Add Polygonal Load
+Add Embankment
+Add Embankment (Cross Section)
+Add Conical Load
+Add Fill Load
+Add Pre-Load
+Add ExcavationAdd ExcavationExcavations and Groundwater
+Add Excavation
+Excavations and Groundwater
+Edit LoadEdit LoadsDelete LoadsMove LoadsCopy LoadsEdit CoordinatesEdit Properties
+Edit Loads
+Delete Loads
+Move Loads
+Copy Loads
+Edit Coordinates
+Edit Properties
+Loads from SAFEï»¿ï»¿Multiple Load ImportExport Modulus of Subgrade Reactions
+ï»¿ï»¿Multiple Load Import
+Export Modulus of Subgrade Reactions
+GroundwaterGroundwater OverviewPiezometric LinesWater GridsPore Water Pressure FunctionAdd Wick Drain RegionSoil Groundwater PropertiesDelete Wick Drain RegionAdd Hydroconsolidation RegionDelete Hydroconsolidation Region
+Groundwater Overview
+Piezometric Lines
+Water Grids
+Pore Water Pressure Function
+Add Wick Drain Region
+Soil Groundwater Properties
+Delete Wick Drain Region
+Add Hydroconsolidation Region
+Delete Hydroconsolidation Region
+Material PropertiesMaterial Properties OverviewSoil PropertiesSoil LayersGround ImprovementDynamic CompactionStone Column DrainageSoil Drainage ConditionsHydroconsolidation Properties
+Material Properties Overview
+Soil Properties
+Soil Layers
+Ground Improvement
+Dynamic Compaction
+Stone Column Drainage
+Soil Drainage Conditions
+Hydroconsolidation Properties
+Soil ProfilesBoreholes OverviewAdd BoreholeAdd Multiple BoreholesEdit BoreholeDelete BoreholeMove BoreholeBorehole EditorEdit Borehole CoordinatesNotes on Soil ProfilesSection CreatorImport from RSLogImport Surface Point Cloud
+Boreholes Overview
+Add Borehole
+Add Multiple Boreholes
+Edit Borehole
+Delete Borehole
+Move Borehole
+Borehole Editor
+Edit Borehole Coordinates
+Notes on Soil Profiles
+Section Creator
+Import from RSLog
+Import Surface Point Cloud
+CPT AnalysisCPT OverviewAdd CPT PointImporting CPT DataCPT Soil ClassificationCPT InterpretationCPT Analysis ResultsCPT Results DisplayViewing Multiple CPTsCPT Chart ControlsRapid CPT Data ImportCPT SimulationSimulated CPT Points & Empirical Settlement AnalysisCPT Simulation SettingsArea Simulation Settings
+CPT Overview
+Add CPT Point
+Importing CPT Data
+CPT Soil Classification
+CPT InterpretationCPT Analysis ResultsCPT Results DisplayViewing Multiple CPTsCPT Chart Controls
+CPT Analysis Results
+CPT Results Display
+Viewing Multiple CPTs
+CPT Chart Controls
+Rapid CPT Data Import
+CPT SimulationSimulated CPT Points & Empirical Settlement AnalysisCPT Simulation SettingsArea Simulation Settings
+Simulated CPT Points & Empirical Settlement Analysis
+CPT Simulation Settings
+Area Simulation Settings
+Field Point GridField Point Grid OverviewNote on Field Point GridsAuto Field Point GridAdd Field Point GridDelete Field Point GridGrid PropertiesNon-Horizontal Field Points
+Field Point Grid Overview
+Note on Field Point Grids
+Auto Field Point Grid
+Add Field Point Grid
+Delete Field Point Grid
+Grid Properties
+Non-Horizontal Field Points
+QueryQuery OverviewAdd Query PointAdd Query LineAdd Query PlaneMove QueryDelete QueryQuery PropertiesQuery Display OptionsGraph QueryExport Query ResultsGraph ToolsGraph LiquefactionTime PointDifferential SettlementIsosurface
+Query Overview
+Add Query Point
+Add Query Line
+Add Query Plane
+Move Query
+Delete Query
+Query Properties
+Query Display Options
+Graph Query
+Export Query Results
+Graph Tools
+Graph Liquefaction
+Time Point
+Differential Settlement
+Isosurface
+LiquefactionLiquefaction OverviewNote on Liquefaction AnalysisLiquefaction Input DataImporting Liquefaction Input DataLiquefaction Depth CorrectionAdvanced Liquefaction OptionsLiquefaction Options - SPTLiquefaction Options - CPTLiquefaction Options - VSTLiquefaction Analysis OptionsAnalysis Methods - SPTAnalysis Methods - CPTAnalysis Methods - VSTLiquefaction Results
+Liquefaction Overview
+Note on Liquefaction Analysis
+Liquefaction Input Data
+Importing Liquefaction Input Data
+Liquefaction Depth Correction
+Advanced Liquefaction OptionsLiquefaction Options - SPTLiquefaction Options - CPTLiquefaction Options - VST
+Liquefaction Options - SPT
+Liquefaction Options - CPT
+Liquefaction Options - VST
+Liquefaction Analysis OptionsAnalysis Methods - SPTAnalysis Methods - CPTAnalysis Methods - VST
+Analysis Methods - SPT
+Analysis Methods - CPT
+Analysis Methods - VST
+Liquefaction Results
+ComputeComputeAuto ComputeBatch Compute
+Compute
+Auto Compute
+Batch Compute
+Analysis ResultsAnalysis Results OverviewAnalysis DataModulus of Subgrade ReactionUndrained Shear StrengthUser DataUser DataDefine User DataEditing User DataDeleting User Data
+Analysis Results Overview
+Analysis Data
+Modulus of Subgrade Reaction
+Undrained Shear Strength
+User DataUser DataDefine User DataEditing User DataDeleting User Data
+User Data
+Define User Data
+Editing User Data
+Deleting User Data
+Empirical Methods
+Viewing and Display OptionsView Options OverviewSidebarContour LegendDepth ControlView ControlsView Control CubeStage TabsReference StageZoom and PanData TipsResize ViewsDisplay OptionsContour OptionsAnimateRotate 3D ViewZoom to PlaneLock to Field Point GridReset ViewRuler
+View Options Overview
+Sidebar
+Contour Legend
+Depth Control
+View Controls
+View Control Cube
+Stage Tabs
+Reference Stage
+Zoom and Pan
+Data Tips
+Resize Views
+Display Options
+Contour Options
+Animate
+Rotate 3D View
+Zoom to Plane
+Lock to Field Point Grid
+Reset View
+Ruler
+Drawing ToolsDrawing Tools OverviewAdd Drawing ToolsDimensioning ToolsText BoxSoil Properties TableLineArrowRectangleCirclePolylinePolygonPencilAxesMeasureContour LabelImageEdit Drawing ToolsEdit Tools OverviewMove / Re-sizeFormat ToolCopy ToolDelete ToolsTool VisibilityScale Image
+Drawing Tools Overview
+Add Drawing ToolsDimensioning ToolsText BoxSoil Properties TableLineArrowRectangleCirclePolylinePolygonPencilAxesMeasureContour LabelImage
+Dimensioning Tools
+Text Box
+Soil Properties Table
+Line
+Arrow
+Rectangle
+Circle
+Polyline
+Polygon
+Pencil
+Axes
+Measure
+Contour Label
+Image
+Edit Drawing ToolsEdit Tools OverviewMove / Re-sizeFormat ToolCopy ToolDelete ToolsTool VisibilityScale Image
+Edit Tools Overview
+Move / Re-size
+Format Tool
+Copy Tool
+Delete Tools
+Tool Visibility
+Scale Image
+ReferencesReferencesAcknowledgements
+References
+Acknowledgements
+Settle3 Overview
+Knowledge BaseTheoryModellingResults Interpretation and DisplaySettle3 FAQs
+Theory
+Modelling
+Results Interpretation and Display
+Settle3 FAQs
+General FeaturesFile OptionsFile OptionsKeyboard ShortcutsPreferencesPrinting and Page SetupSend by E-mailViewsPlan / 3D ViewPlan View3D ViewReport GeneratorChart ViewEntering GeometryEntering CoordinatesUndo VertexDrawing Arc SegmentsDrawing CirclesMirror and CloseView LimitsSnapGridUndo / RedoProject Summary
+File OptionsFile OptionsKeyboard ShortcutsPreferencesPrinting and Page SetupSend by E-mail
+File Options
+Keyboard Shortcuts
+Preferences
+Printing and Page Setup
+Send by E-mail
+ViewsPlan / 3D ViewPlan View3D ViewReport GeneratorChart View
+Plan / 3D View
+Plan View
+3D View
+Report Generator
+Chart View
+Entering GeometryEntering CoordinatesUndo VertexDrawing Arc SegmentsDrawing CirclesMirror and CloseView LimitsSnapGrid
+Entering Coordinates
+Undo Vertex
+Drawing Arc Segments
+Drawing Circles
+Mirror and Close
+View Limits
+Snap
+Grid
+Undo / Redo
+Project Summary
+Import / ExportImportImport DXFImport ImageImport Surface Point CloudExportExport DXFExport ImageExport Data to Excel
+ImportImport DXFImport ImageImport Surface Point Cloud
+Import DXF
+Import Image
+Import Surface Point Cloud
+ExportExport DXFExport ImageExport Data to Excel
+Export DXF
+Export Image
+Export Data to Excel
+Project SettingsProject Settings OverviewStress ComputationTime-Dependent ConsolidationUnitsStagesSoil ProfilesInterpolation MethodsGroundwaterCPT AnalysisLiquefactionAdvanced Settings
+Project Settings Overview
+Stress Computation
+Time-Dependent Consolidation
+Units
+Stages
+Soil Profiles
+Interpolation Methods
+Groundwater
+CPT Analysis
+Liquefaction
+Advanced Settings
+LoadsLoads OverviewAdd LoadAdd Rectangular LoadAdd Circular LoadAdd Polygonal LoadAdd EmbankmentAdd Embankment (Cross Section)Add Conical LoadAdd Fill LoadAdd Pre-LoadAdd ExcavationAdd ExcavationExcavations and GroundwaterEdit LoadEdit LoadsDelete LoadsMove LoadsCopy LoadsEdit CoordinatesEdit PropertiesLoads from SAFEï»¿ï»¿Multiple Load ImportExport Modulus of Subgrade Reactions
+Loads Overview
+Add LoadAdd Rectangular LoadAdd Circular LoadAdd Polygonal LoadAdd EmbankmentAdd Embankment (Cross Section)Add Conical LoadAdd Fill Load
+Add Rectangular Load
+Add Circular Load
+Add Polygonal Load
+Add Embankment
+Add Embankment (Cross Section)
+Add Conical Load
+Add Fill Load
+Add Pre-Load
+Add ExcavationAdd ExcavationExcavations and Groundwater
+Add Excavation
+Excavations and Groundwater
+Edit LoadEdit LoadsDelete LoadsMove LoadsCopy LoadsEdit CoordinatesEdit Properties
+Edit Loads
+Delete Loads
+Move Loads
+Copy Loads
+Edit Coordinates
+Edit Properties
+Loads from SAFEï»¿ï»¿Multiple Load ImportExport Modulus of Subgrade Reactions
+ï»¿ï»¿Multiple Load Import
+Export Modulus of Subgrade Reactions
+GroundwaterGroundwater OverviewPiezometric LinesWater GridsPore Water Pressure FunctionAdd Wick Drain RegionSoil Groundwater PropertiesDelete Wick Drain RegionAdd Hydroconsolidation RegionDelete Hydroconsolidation Region
+Groundwater Overview
+Piezometric Lines
+Water Grids
+Pore Water Pressure Function
+Add Wick Drain Region
+Soil Groundwater Properties
+Delete Wick Drain Region
+Add Hydroconsolidation Region
+Delete Hydroconsolidation Region
+Material PropertiesMaterial Properties OverviewSoil PropertiesSoil LayersGround ImprovementDynamic CompactionStone Column DrainageSoil Drainage ConditionsHydroconsolidation Properties
+Material Properties Overview
+Soil Properties
+Soil Layers
+Ground Improvement
+Dynamic Compaction
+Stone Column Drainage
+Soil Drainage Conditions
+Hydroconsolidation Properties
+Soil ProfilesBoreholes OverviewAdd BoreholeAdd Multiple BoreholesEdit BoreholeDelete BoreholeMove BoreholeBorehole EditorEdit Borehole CoordinatesNotes on Soil ProfilesSection CreatorImport from RSLogImport Surface Point Cloud
+Boreholes Overview
+Add Borehole
+Add Multiple Boreholes
+Edit Borehole
+Delete Borehole
+Move Borehole
+Borehole Editor
+Edit Borehole Coordinates
+Notes on Soil Profiles
+Section Creator
+Import from RSLog
+Import Surface Point Cloud
+CPT AnalysisCPT OverviewAdd CPT PointImporting CPT DataCPT Soil ClassificationCPT InterpretationCPT Analysis ResultsCPT Results DisplayViewing Multiple CPTsCPT Chart ControlsRapid CPT Data ImportCPT SimulationSimulated CPT Points & Empirical Settlement AnalysisCPT Simulation SettingsArea Simulation Settings
+CPT Overview
+Add CPT Point
+Importing CPT Data
+CPT Soil Classification
+CPT InterpretationCPT Analysis ResultsCPT Results DisplayViewing Multiple CPTsCPT Chart Controls
+CPT Analysis Results
+CPT Results Display
+Viewing Multiple CPTs
+CPT Chart Controls
+Rapid CPT Data Import
+CPT SimulationSimulated CPT Points & Empirical Settlement AnalysisCPT Simulation SettingsArea Simulation Settings
+Simulated CPT Points & Empirical Settlement Analysis
+CPT Simulation Settings
+Area Simulation Settings
+Field Point GridField Point Grid OverviewNote on Field Point GridsAuto Field Point GridAdd Field Point GridDelete Field Point GridGrid PropertiesNon-Horizontal Field Points
+Field Point Grid Overview
+Note on Field Point Grids
+Auto Field Point Grid
+Add Field Point Grid
+Delete Field Point Grid
+Grid Properties
+Non-Horizontal Field Points
+QueryQuery OverviewAdd Query PointAdd Query LineAdd Query PlaneMove QueryDelete QueryQuery PropertiesQuery Display OptionsGraph QueryExport Query ResultsGraph ToolsGraph LiquefactionTime PointDifferential SettlementIsosurface
+Query Overview
+Add Query Point
+Add Query Line
+Add Query Plane
+Move Query
+Delete Query
+Query Properties
+Query Display Options
+Graph Query
+Export Query Results
+Graph Tools
+Graph Liquefaction
+Time Point
+Differential Settlement
+Isosurface
+LiquefactionLiquefaction OverviewNote on Liquefaction AnalysisLiquefaction Input DataImporting Liquefaction Input DataLiquefaction Depth CorrectionAdvanced Liquefaction OptionsLiquefaction Options - SPTLiquefaction Options - CPTLiquefaction Options - VSTLiquefaction Analysis OptionsAnalysis Methods - SPTAnalysis Methods - CPTAnalysis Methods - VSTLiquefaction Results
+Liquefaction Overview
+Note on Liquefaction Analysis
+Liquefaction Input Data
+Importing Liquefaction Input Data
+Liquefaction Depth Correction
+Advanced Liquefaction OptionsLiquefaction Options - SPTLiquefaction Options - CPTLiquefaction Options - VST
+Liquefaction Options - SPT
+Liquefaction Options - CPT
+Liquefaction Options - VST
+Liquefaction Analysis OptionsAnalysis Methods - SPTAnalysis Methods - CPTAnalysis Methods - VST
+Analysis Methods - SPT
+Analysis Methods - CPT
+Analysis Methods - VST
+Liquefaction Results
+ComputeComputeAuto ComputeBatch Compute
+Compute
+Auto Compute
+Batch Compute
+Analysis ResultsAnalysis Results OverviewAnalysis DataModulus of Subgrade ReactionUndrained Shear StrengthUser DataUser DataDefine User DataEditing User DataDeleting User Data
+Analysis Results Overview
+Analysis Data
+Modulus of Subgrade Reaction
+Undrained Shear Strength
+User DataUser DataDefine User DataEditing User DataDeleting User Data
+User Data
+Define User Data
+Editing User Data
+Deleting User Data
+Empirical Methods
+Viewing and Display OptionsView Options OverviewSidebarContour LegendDepth ControlView ControlsView Control CubeStage TabsReference StageZoom and PanData TipsResize ViewsDisplay OptionsContour OptionsAnimateRotate 3D ViewZoom to PlaneLock to Field Point GridReset ViewRuler
+View Options Overview
+Sidebar
+Contour Legend
+Depth Control
+View Controls
+View Control Cube
+Stage Tabs
+Reference Stage
+Zoom and Pan
+Data Tips
+Resize Views
+Display Options
+Contour Options
+Animate
+Rotate 3D View
+Zoom to Plane
+Lock to Field Point Grid
+Reset View
+Ruler
+Drawing ToolsDrawing Tools OverviewAdd Drawing ToolsDimensioning ToolsText BoxSoil Properties TableLineArrowRectangleCirclePolylinePolygonPencilAxesMeasureContour LabelImageEdit Drawing ToolsEdit Tools OverviewMove / Re-sizeFormat ToolCopy ToolDelete ToolsTool VisibilityScale Image
+Drawing Tools Overview
+Add Drawing ToolsDimensioning ToolsText BoxSoil Properties TableLineArrowRectangleCirclePolylinePolygonPencilAxesMeasureContour LabelImage
+Dimensioning Tools
+Text Box
+Soil Properties Table
+Line
+Arrow
+Rectangle
+Circle
+Polyline
+Polygon
+Pencil
+Axes
+Measure
+Contour Label
+Image
+Edit Drawing ToolsEdit Tools OverviewMove / Re-sizeFormat ToolCopy ToolDelete ToolsTool VisibilityScale Image
+Edit Tools Overview
+Move / Re-size
+Format Tool
+Copy Tool
+Delete Tools
+Tool Visibility
+Scale Image
+ReferencesReferencesAcknowledgements
+References
+Acknowledgements
+Add Embankment
+An embankmentloadcan be defined with theAdd Embankmentoption. Embankments can have multiple layers with user-definedstagingsequence. Embankments are defined by a 2-dimensional cross-section, but represent 3-dimensional loads, because the embankments have a finite length, with user-defined end angles, and can be placed at any orientation with respect to other loads.
+To add an embankment load:
+SelectLoads > Loads by Layer
+You will see theEmbankment Designerdialog. This dialog allows you to define the 2-dimensional cross-section of the embankment. Enter the following information:
+Number of layers
+Base Width
+Properties of each layer (installation stage, bench width, bench angle, height, unit weight)
+Near End / Far End Angle
+Bottom Elevation / Depth
+Advanced embankment staging
+Display Properties (optional)
+A preview of the embankment cross-section will be displayed in the dialog, as you enter the parameters. See below for details about the input parameters. When you are finished defining the embankment properties, select OK.
+You will now be prompted to define the location and length of the embankment in thePlan Viewby entering the two endpoints of the longitudinal center line of the embankment - the "near" point and "far" point. The two points can be entered graphically with the mouse, or you can use the keyboard to type in the x,y coordinates in the prompt line.If the embankment is symmetric, then it does not matter in which order you enter the two points.If the embankment is NOT symmetric (e.g. left and right bench widths are different), then the order in which you enter the two points determines the apparent orientation of the embankment. See the note below.
+If the embankment is symmetric, then it does not matter in which order you enter the two points.
+If the embankment is NOT symmetric (e.g. left and right bench widths are different), then the order in which you enter the two points determines the apparent orientation of the embankment. See the note below.
+As soon as the embankment location has been entered, the embankment will be added to the model, and displayed in both the Plan View and 3D View.
+Embankment Designer
+In the Embankment Designer dialog, the following input parameters define the embankment cross-section, layer properties and staging.
+Number of Layers- the number of layers needed to model the embankment construction.
+Base Width- the maximum width at the base of the embankment, as shown in the following figure.
+Near End / Far End Angles- this defines the slope at each end of the embankment. If you are not concerned with modelling the ends of the embankment, then you can just leave the default values of 90 degrees (i.e. a vertical face at each end of the embankment).
+Remove Entire Embankment in Stage- if you select this checkbox you can define a removal stage for the entire embankment.
+The following parameters are required for each layer of the embankment.
+Stage- the installationstagefor each layer of the embankment (see below for advanced staging options)
+Bench Width- the bench width of each layer, with respect to the previous layer. The left and right bench width can be defined independently.
+Angle- the slope angle of each layer. The left and right angle can be defined independently.
+Height- the height of each layer.
+Unit Weight- the unit weight of the material of each layer.
+Advanced Embankment Staging
+Advanced embankment staging allows you to increase or decrease the width of embankment layers at any stage, or remove layers at any stage, as described below.
+Select theAdvancedbutton in the Embankment Designer dialog.
+You will see the Advanced Embankment Staging dialog. Select theAdvanced Stagingcheckbox.
+Select theAddbutton to create the required number of rows in the dialog.
+For each row:
+Select a stage
+Enter a layer number
+To increase the width of a layer at the specified stage, enter a value forAdd to Leftand/orAdd to Right. Note: to decrease the width you can enter a negative number.
+If you wish to completely remove a layer, select theRemovecheckbox.
+When you are finished entering the advanced embankment staging information, select OK. You will return to the Embankment Designer dialog. Notice that the preview of the embankment cross-section displayed in the dialog, now includes the advanced staging information.
+Version 1 Embankment End Geometry
+In the Advanced Embankment Staging dialog, you will notice a checkbox forVersion 1 Embankment End Geometry.
+If you select this checkbox, the ends of the embankment will be generated according to the algorithm used inSettle3Version 1. The purpose of this option is to allow you to replicate version 1 results.
+However, inSettle3version 2, the algorithm for generating the embankment ends has been improved, to better represent actual construction. This is the recommended and default method. You should only select this checkbox if you wish to replicate or compare results withSettle3version 1 files.
+Note about Infinite Embankments
+You cannot explicitly model an embankment of infinite length inSettle3(e.g. if you wish to simulate a 2-dimensional plane strain analysis). To simulate an embankment of "infinite" length inSettle3, simply define a length which is sufficient to avoid the 3-dimensional end effects of the embankment load, at the measurement point of interest.
+Unlock instant, expert engineering insights right now, 24/7 with RSInsight.
+Founded in 1996, Rocscience is a world leader in developing 2D and 3D software for civil, mining, and geotechnical engineers. As engineers ourselves, we know the importance of having reliable and easy-to-use software. Thatâs why we constantly develop and refine our programs to make expert solutions that work for you.
+Slope Stability
+Excavation Design
+Settlement & Foundation
+All Products
+Plans & Licenses
+Pricing Table
+Academic Bundle
+Free Trial
+Resources
+User Guides
+Hoek's Corner
+Training
+RocNews
+Program Downloads
+Install & Activate
+License Support
+Support Policy
+Get Support
+Company
+Careers
+Contact Us
+DIANA
+3GSM
+2Si

@@ -1,0 +1,294 @@
+{
+  "session_id": "23fedd10-2a5d-4aec-9505-17e04597ad48",
+  "user_id": null,
+  "status": "active",
+  "created_at": "2025-09-27 06:37:56.087829",
+  "updated_at": "2025-09-27 06:55:59.535992",
+  "expires_at": "2025-09-28 06:37:56.087872",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are a helpful AI assistant specializing in geotechnical engineering. You can help with calculations, provide information from documentation, and answer questions about settlement analysis, bearing capacity, and other geotechnical topics.",
+      "timestamp": "2025-09-27 06:37:56.087936",
+      "metadata": {},
+      "tool_calls": null,
+      "tool_call_id": null
+    },
+    {
+      "role": "user",
+      "content": "Calculate bearing capacity for width 2m, depth 1m, cohesion 20 kPa, friction angle 30 degrees, unit weight 18 kN/m3",
+      "timestamp": "2025-09-27 06:37:56.089847",
+      "metadata": {},
+      "tool_calls": null,
+      "tool_call_id": null
+    },
+    {
+      "role": "assistant",
+      "content": "I've calculated the bearing capacity for you. Here are the results:\n\n**Bearing Capacity Calculation Results:**\n- Ultimate Bearing Capacity: 734.40 kPa\n- Method: Terzaghi Bearing Capacity Analysis (Cohesionless)\n- Footing Diameter: 2.0 m\n- Unit Weight: 18.0 kN/m\u00b3\n- Footing Depth: 1.0 m\n- Friction Angle: 30.0\u00b0\n- Execution Time: 1.4 ms\n\n**Bearing Capacity Factors:**\n- Nc: 30.14\n- Nq: 18.40\n- Nr: 22.40\n\nFormula used: q_ult = \u03b3*Df*Nq + 0.5*\u03b3*B*Nr",
+      "timestamp": "2025-09-27 06:38:01.053583",
+      "metadata": {
+        "tool_calls_made": [
+          {
+            "tool_name": "calculate_bearing_capacity",
+            "tool_category": "geotechnical",
+            "description": "Calculate ultimate bearing capacity using Terzaghi method for cohesionless soils",
+            "parameters": {
+              "footing_diameter": 2.0,
+              "unit_weight": 18.0,
+              "footing_depth": 1.0,
+              "friction_angle": 30.0,
+              "description": "Bearing capacity calculation with diameter 2.0 m, unit weight 18.0 kN/m\u00b3, depth 1.0 m, friction angle 30.0\u00b0 (all from user input)"
+            },
+            "result": {
+              "calculation_type": "bearing_capacity",
+              "method": "Terzaghi Bearing Capacity Analysis (Cohesionless)",
+              "inputs": {
+                "footing_diameter_m": 2.0,
+                "unit_weight_kN_m3": 18.0,
+                "footing_depth_m": 1.0,
+                "friction_angle_deg": 30.0,
+                "description": "Bearing capacity calculation with diameter 2.0 m, unit weight 18.0 kN/m\u00b3, depth 1.0 m, friction angle 30.0\u00b0 (all from user input)"
+              },
+              "bearing_capacity_factors": {
+                "Nc": 30.14,
+                "Nq": 18.4,
+                "Nr": 22.4
+              },
+              "results": {
+                "ultimate_bearing_capacity_kPa": 734.4,
+                "factor_of_safety_note": "Apply appropriate factor of safety for allowable bearing capacity"
+              },
+              "formula": "q_ult = \u03b3*Df*Nq + 0.5*\u03b3*B*Nr (cohesionless soil)",
+              "trace": [
+                {
+                  "step": "validation",
+                  "status": "start"
+                },
+                {
+                  "step": "validation",
+                  "status": "passed"
+                },
+                {
+                  "step": "factor_lookup",
+                  "friction_angle": 30.0
+                },
+                {
+                  "step": "bearing_capacity_factors",
+                  "Nc": 30.14,
+                  "Nq": 18.4,
+                  "Nr": 22.4,
+                  "interpolated": false
+                },
+                {
+                  "step": "calculation",
+                  "formula": "q_ult = \u03b3*Df*Nq + 0.5*\u03b3*B*Nr",
+                  "term1_\u03b3DfNq": 331.2,
+                  "term2_0.5\u03b3BNr": 403.2,
+                  "q_ult": 734.4,
+                  "units": "kPa"
+                }
+              ]
+            },
+            "status": "success",
+            "error_message": null,
+            "execution_time_ms": 1.367,
+            "timestamp": "2025-09-27 06:38:01.053224"
+          }
+        ],
+        "tool_calls_detailed": [
+          {
+            "tool_name": "calculate_bearing_capacity",
+            "tool_category": "geotechnical",
+            "description": "Calculate ultimate bearing capacity using Terzaghi method for cohesionless soils",
+            "parameters": {
+              "footing_diameter": 2.0,
+              "unit_weight": 18.0,
+              "footing_depth": 1.0,
+              "friction_angle": 30.0,
+              "description": "Bearing capacity calculation with diameter 2.0 m, unit weight 18.0 kN/m\u00b3, depth 1.0 m, friction angle 30.0\u00b0 (all from user input)"
+            },
+            "result": {
+              "calculation_type": "bearing_capacity",
+              "method": "Terzaghi Bearing Capacity Analysis (Cohesionless)",
+              "inputs": {
+                "footing_diameter_m": 2.0,
+                "unit_weight_kN_m3": 18.0,
+                "footing_depth_m": 1.0,
+                "friction_angle_deg": 30.0,
+                "description": "Bearing capacity calculation with diameter 2.0 m, unit weight 18.0 kN/m\u00b3, depth 1.0 m, friction angle 30.0\u00b0 (all from user input)"
+              },
+              "bearing_capacity_factors": {
+                "Nc": 30.14,
+                "Nq": 18.4,
+                "Nr": 22.4
+              },
+              "results": {
+                "ultimate_bearing_capacity_kPa": 734.4,
+                "factor_of_safety_note": "Apply appropriate factor of safety for allowable bearing capacity"
+              },
+              "formula": "q_ult = \u03b3*Df*Nq + 0.5*\u03b3*B*Nr (cohesionless soil)",
+              "trace": [
+                {
+                  "step": "validation",
+                  "status": "start"
+                },
+                {
+                  "step": "validation",
+                  "status": "passed"
+                },
+                {
+                  "step": "factor_lookup",
+                  "friction_angle": 30.0
+                },
+                {
+                  "step": "bearing_capacity_factors",
+                  "Nc": 30.14,
+                  "Nq": 18.4,
+                  "Nr": 22.4,
+                  "interpolated": false
+                },
+                {
+                  "step": "calculation",
+                  "formula": "q_ult = \u03b3*Df*Nq + 0.5*\u03b3*B*Nr",
+                  "term1_\u03b3DfNq": 331.2,
+                  "term2_0.5\u03b3BNr": 403.2,
+                  "q_ult": 734.4,
+                  "units": "kPa"
+                }
+              ]
+            },
+            "status": "success",
+            "error_message": null,
+            "execution_time_ms": 1.367,
+            "timestamp": "2025-09-27 06:38:01.053224"
+          }
+        ],
+        "rag_context_used": true,
+        "processing_time": 1.549283,
+        "sources": [
+          {
+            "content": "</div>\n        </div>\n    </div>\n</div></div>\n<div>\n\n\n    <div>\n\n\n\n    <c4d-footer-container><!---->\n      <c4d-footer>\n        <!--?lit$328153322$--> <c4d-footer-nav>\n              <!--?lit$328153322$--><!---->\n                  <c4d-footer-nav-group>\n                    <!--?lit$328153322$--><!---->\n                        <c4d-footer-nav-item href=\"https://www.ibm.com/products?lnk=flatitem\"><!--?lit$328153322$-->Products</c4d-footer-nav-item>\n                      <!----><!---->\n                        <c4d-footer-nav-item href=\"https://www.ibm.com/consulting?lnk=flatitem\"><!--?lit$328153322$-->Consulting services</c4d-footer-nav-item>\n                      <!----><!---->\n                        <c4d-footer-nav-item href=\"https://www.ibm.com/industries?lnk=flatitem\"><!--?lit$328153322$-->Industries</c4d-footer-nav-item>\n                      <!----><!---->\n                        <c4d-footer-nav-item href=\"https://www.ibm.com/case-studies?lnk=flatitem\"><!--?lit$328153322$-->Case studies</c4d-footer-nav-item>\n                      <!----><!---->\n                        <c4d-footer-nav-item href=\"https://www.ibm.com/financing?lnk=flatitem\"><!--?lit$328153322$-->Financing</c4d-footer-nav-item>\n                      <!----><!---->\n                        <c4d-footer-nav-item href=\"https://research.ibm.com/?lnk=flatitem\"><!--?lit$328153322$-->Research</c4d-footer-nav-item>\n                      <!---->\n                  </c4d-footer-nav-group>\n                <!----><!---->\n                  <c4d-footer-nav-group>\n                    <!--?lit$328153322$--><!---->\n                        <c4d-footer-nav-item href=\"https://www.linkedin.com/company/ibm\"><!--?lit$328153322$-->LinkedIn</c4d-footer-nav-item>\n                      <!----><!---->\n                        <c4d-footer-nav-item href=\"https://www.twitter.com/ibm\"><!--?lit$328153322$-->X</c4d-footer-nav-item>\n                      <!----><!---->\n                        <c4d-footer-nav-item href=\"https://www.instagram.com/ibm\"><!--?lit$328153322$-->Instagram</c4d-footer-nav-item>\n                      <!----><!---->\n                        <c4d-footer-nav-item href=\"https://www.youtube.com/@IBM\"><!--?lit$328153322$-->YouTube</c4d-footer-nav-item>\n                      <!----><!---->\n                        <c4d-footer-nav-item href=\"https://www.ibm.com/think/podcasts\"><!--?lit$328153322$-->Podcasts</c4d-footer-nav-item>\n                      <!---->\n                  </c4d-footer-nav-group>\n                <!----><!---->\n                  <c4d-footer-nav-group>\n                    <!--?lit$328153322$--><!---->\n                        <c4d-footer-nav-item href=\"https://www.ibm.com/partnerplus/directory/companies\"><!--?lit$328153322$-->Business partners</c4d-footer-nav-item>\n                      <!----><!---->\n                        <c4d-footer-nav-item href=\"https://www.ibm.com/docs/en?lnk=flathl\"><!--?lit$328153322$-->Documentation</c4d-footer-nav-item>\n                      <!----><!---->\n                        <c4d-footer-nav-item href=\"https://www.ibm.com/events/\"><!--?lit$328153322$-->Events</c4d-footer-nav-item>\n                      <!----><!---->\n                        <c4d-footer-nav-item href=\"https://www.ibm.com/subscribe/\"><!--?lit$328153322$-->Subscription center</c4d-footer-nav-item>\n                      <!----><!---->\n                        <c4d-footer-nav-item href=\"https://www.",
+            "source": "https://www.ibm.com/think/topics/machine-learning",
+            "link": null,
+            "score": -10.911921501159668
+          },
+          {
+            "content": "</c4d-cta-block-item-row>\n\n\n    \n    \n\n\n\n</c4d-cta-block>\n\n<!-- Author markup -->\n\n\n    \n    \n\n\n</div>\n\n        \n    </div>\n\n</div>\n\n</div>\n</div>\n\n    \n        <div>\n\n    \n\n\n\n<div>\n    <div>\n\n    \n    \n    \n    <div>\n        \n        <div>\n\n<div>\n    \n    <div>\n        \n            \n                \n                    <div>\n                        \n                        \n                            <c4d-cta-block>\n                                <div>\n                                    \n\n  \n    \n    <a></a>\n  \n\n<span>Take the next step</span>\n\n\n\n    \n\n                                </div>\n                                <c4d-content-block-copy><c4d-content-block-paragraph>\n                                        <div>\n    <p>Get one-stop access to capabilities that span the AI development lifecycle. Produce powerful AI solutions with user-friendly interfaces, workflows and access to industry-standard APIs and SDKs.</p>\n\n    \n    \n    \n    \n\n</div>\n                                    </c4d-content-block-paragraph></c4d-content-block-copy>\n\n                                \n                                    \n\n\n    <c4d-button-group>\n        \n    \n    \n    \n    \n    <a href=\"https://www.ibm.com/products/watsonx-ai\">\n        <c4d-button-group-item href=\"https://www.ibm.com/products/watsonx-ai\">\n            <span>Explore watsonx.ai</span>\n            \n            \n        </c4d-button-group-item>\n    </a>\n    \n    \n    \n    <a href=\"https://www.ibm.com/account/reg/signup?formid=DEMO-dataaiwatsonxai\">\n        <c4d-button-group-item href=\"https://www.ibm.com/account/reg/signup?formid=DEMO-dataaiwatsonxai\">\n            <span>Book a live demo</span>\n            \n            \n        </c4d-button-group-item>\n    </a>\n    \n    \n    \n    \n\n    \n\n     \n\n        \n    \n    </c4d-button-group>\n\n\n                                \n                            </c4d-cta-block>\n                            \n                        \n                    </div>\n                    \n                \n            \n        \n    </div>\n</div>\n\n    \n    </div>\n\n        \n    </div>\n\n</div>\n\n</div>\n</div>\n\n    \n\n\n\n</div>\n<div>\n\n    \n    \n    \n    <div>\n        \n        <div>\n<div>\n    <div>\n        <div>\n            <div>\n                <div>\n                    <div>\n                        <h5>\n                            \n\n\n\n  \n    <span>Footnotes </span>\n\n\n\n\n\n\n    \n\n\n                        </h5>\n                    </div>\n                </div>\n                \n                <div>\n                    <div>\n                        <div>\n    <p>All links reside outside ibm.com</p>\n<p>1.\u00a0 <a href=\"https://people.csail.mit.edu/brooks/idocs/Samuel.pdf\">\"Some Studies in Machine Learning Using the Game of Checkers</a>\u00a0<em>IBM Journal\u00a0</em>(accessed through MIT), 3 July 1959<br>\n2. <a href=\"https://www.i-jmr.org/2023/1/e42540\">\"Using Decision Trees as an Expert System for Clinical Decision Support for COVID-19,</a> <em>Interactive Journal of Medical Research, Vol 12</em>, 30 January 2023<br>\n3. <a href=\"https://cs.uwaterloo.ca/~y328yu/classics/Hecht-Nielsen.pdf\">\"Kolmogorov's Mapping Neural Network Existence Theorem,</a>\u00a0<em>Proceedings of the IEEE First International Conference on Neural Networks </em>(accessed through University of Waterloo)<em>,\u00a0</em>1987<br>\n4. <a href=\"https://archive.nyu.edu/bitstream/2451/14329/1/IS-92-13.pdf\">\"Multilayer Feedforward Networks with a Non-Polynomial Activation Function Can Approximate Any Function,</a> Center for Research on Information Systems (New York University), March 1992</p>\n\n    \n    \n    \n    \n\n</div>\n                    </div>\n                </div>\n            </div>\n        </div>\n    </div>\n</div>\n</div>\n\n        \n    </div>\n\n</div>\n\n        \n    </div>\n\n\n            </div>\n        </div>\n    </div>\n</div></div>\n<div>\n\n\n    <div>",
+            "source": "https://www.ibm.com/think/topics/machine-learning",
+            "link": null,
+            "score": -11.114034652709961
+          },
+          {
+            "content": "ibm.com/contact/global\"><!--?lit$328153322$-->Contact IBM</c4d-legal-nav-item>\n            <!----><!---->\n              <c4d-legal-nav-item href=\"https://www.ibm.com/us-en/privacy\"><!--?lit$328153322$-->Privacy</c4d-legal-nav-item>\n            <!----><!---->\n              <c4d-legal-nav-item href=\"https://www.ibm.com/legal?lnk=flg-tous-usen\"><!--?lit$328153322$-->Terms of use</c4d-legal-nav-item>\n            <!----><!---->\n              <c4d-legal-nav-item href=\"https://www.ibm.com/able/?lnk=flg-acce-usen\"><!--?lit$328153322$-->Accessibility</c4d-legal-nav-item>\n            <!---->\n          <!--?lit$328153322$-->\n          <!--?lit$328153322$-->\n          <!--?lit$328153322$-->\n        </c4d-legal-nav>\n      </c4d-footer>\n    </c4d-footer-container>\n\n\n    \n    </div>\n\n\n\n\n    \n    \n</div>\n\n        \n    </div>\n\n</div>\n\n</c4d-video-cta-container><div>\n    <div>\n        <div>\n            <div>\n\n                <div>\n                    <c4d-video-player-container><!---->\n      </c4d-video-player-container>\n                </div>\n            </div>\n        </div>\n    </div>\n</div>\n\n\n    \n    <!-- Added for Adobe analytics implementation ADCMS-5834\n<script type=\"text/javascript\">\n\n    adobeDataLayer.push({\n        \"event\": \"linkClick\",\n        \"web\": {\n            \"webPageDetails\": {\n                \"URL\": document.URL,\n                \"name\": \"home\"\n            },\n            \"webInteraction\": {\n                \"linkClick\":\"event\",\n                \"value\":\"1\",\n                \"type\": \"other\",\n                \"URL\": document.URL,\n                \"name\": \"linkClick: \" +  document.URL\n            }\n        },\n    })\n</script>  !-->\n\n<!-- Added for Adobe analytics implementation ADCMS-5834 & ADCMS-6152 !-->\n<div><!----></div>\n<div><!----></div>\n<div><!----></div>\n<div><!----></div>\n<div>\n<!---->\n      <c4d-lightbox-video-player-composite>\n      <!----><!--?--></c4d-lightbox-video-player-composite>\n    </div>\n<div>\n<!---->\n      </div>\n</body>\n</html>",
+            "source": "https://www.ibm.com/think/topics/machine-learning",
+            "link": null,
+            "score": -11.13299560546875
+          }
+        ]
+      },
+      "tool_calls": null,
+      "tool_call_id": null
+    },
+    {
+      "role": "user",
+      "content": "hello",
+      "timestamp": "2025-09-27 06:50:35.592551",
+      "metadata": {},
+      "tool_calls": null,
+      "tool_call_id": null
+    },
+    {
+      "role": "assistant",
+      "content": "I'm sorry, I encountered an error while processing your message: Invalid format specifier ' true/false,\n    \"tool_name\": \"tool_name_if_needed\" or null,\n    \"use_rag\": true/false,\n    \"reasoning\": \"brief explanation of your decision\",\n    \"confidence\": 0.0-1.0\n' for object of type 'str'",
+      "timestamp": "2025-09-27 06:50:35.593138",
+      "metadata": {
+        "error": "Invalid format specifier ' true/false,\n    \"tool_name\": \"tool_name_if_needed\" or null,\n    \"use_rag\": true/false,\n    \"reasoning\": \"brief explanation of your decision\",\n    \"confidence\": 0.0-1.0\n' for object of type 'str'"
+      },
+      "tool_calls": null,
+      "tool_call_id": null
+    },
+    {
+      "role": "user",
+      "content": "hello",
+      "timestamp": "2025-09-27 06:52:03.906296",
+      "metadata": {},
+      "tool_calls": null,
+      "tool_call_id": null
+    },
+    {
+      "role": "assistant",
+      "content": "I'm sorry, I couldn't generate a proper response at the moment. Please try again or ask for a specific calculation.",
+      "timestamp": "2025-09-27 06:52:13.429845",
+      "metadata": {
+        "tool_calls_made": [],
+        "tool_calls_detailed": [],
+        "rag_context_used": false,
+        "processing_time": 7.987065,
+        "sources": []
+      },
+      "tool_calls": null,
+      "tool_call_id": null
+    },
+    {
+      "role": "user",
+      "content": "hello",
+      "timestamp": "2025-09-27 06:55:01.995750",
+      "metadata": {},
+      "tool_calls": null,
+      "tool_call_id": null
+    },
+    {
+      "role": "assistant",
+      "content": "Hello! How can I help you with your geotechnical engineering needs today? Do you have any questions about settlement, bearing capacity, or other geotechnical topics? Or would you like me to perform a calculation for you?\n",
+      "timestamp": "2025-09-27 06:55:09.457944",
+      "metadata": {
+        "tool_calls_made": [],
+        "tool_calls_detailed": [],
+        "rag_context_used": false,
+        "processing_time": 5.53063,
+        "sources": []
+      },
+      "tool_calls": null,
+      "tool_call_id": null
+    },
+    {
+      "role": "user",
+      "content": "What is bearing capacity?",
+      "timestamp": "2025-09-27 06:55:26.518483",
+      "metadata": {},
+      "tool_calls": null,
+      "tool_call_id": null
+    },
+    {
+      "role": "assistant",
+      "content": "I'm sorry, I couldn't generate a proper response at the moment. Please try again or ask for a specific calculation.",
+      "timestamp": "2025-09-27 06:55:59.535935",
+      "metadata": {
+        "tool_calls_made": [],
+        "tool_calls_detailed": [],
+        "rag_context_used": true,
+        "processing_time": 7.581721,
+        "sources": [
+          {
+            "text": "Each house is\nrepresented as a vector embedding with 3 dimensions:\n\n[square footage, bedrooms, age]\n\n. A 30-year-old house with 4 bedrooms and 1900 square feet could be\nrepresented as\n\n[1900, 4, 30]\n\n(though for mathematical purposes those numbers might first be scaled, or\nnormalized, to a more uniform range).\n\nThe algorithm is a straightforward mathematical function:\n\nPrice = (A * square footage) + (B * number of rooms) \u2013 (C * Age) + Base Price\n\n.\n\nHere, A, B and C are the model parameters: adjusting them will adjust how\nheavily the model weighs each variable. The goal of machine learning is to\nfind the optimal values for such model parameters. While most real-world\ninstances of machine learning involve more complex algorithms with a greater\nnumber of input variables, the principle remains the same: optimizing the\nalgorithm's adjustable parameters to yield greater accuracy.\n\n##\n\n## Types of machine learning\n\nAll machine learning methods can be categorized as one of three distinct\nlearning paradigms: supervised learning, unsupervised learning or\nreinforcement learning, based on the nature of their training objectives and\n(often but not always) by the type of training data they entail.\n\n  * Supervised learning trains a model to predict the \u201ccorrect\u201d output for a given input. It applies to tasks that require some degree of accuracy relative to some external \u201cground truth,\u201d such as classification or regression.\n  * Unsupervised learning trains a model to discern intrinsic patterns, dependencies and correlations in data. Unlike in supervised learning, unsupervised learning tasks don\u2019t involve any external ground truth against which its outputs should be compared.\n  * Reinforcement learning (RL) trains a model to evaluate its environment and take an action that will garner the greatest reward. RL scenarios don\u2019t entail the existence of a singular ground truth, but they do entail the existence of \u201cgood\u201d and \u201cbad\u201d (or neutral) actions.\n\nThe end-to-end training process for a given model can, and often does, involve\nhybrid approaches that leverage more than one of these learning paradigms. For\ninstance, unsupervised learning is often used to preprocess data for use in\nsupervised or reinforcement learning. Large language models (LLMs) typically\nundergo their initial training (pre-training) and fine-tuning through variants\nof supervised learning, followed by more fine-tuning through RL techniques\nsuch as reinforcement learning from human feedback (RLHF).\n\nIn a similar but distinct practice, various ensemble learning methods\naggregate the outputs of multiple algorithms.  \n  \n\n### Supervised machine learning\n\nSupervised learning algorithms train models for tasks requiring accuracy, such\nas classification or regression. Supervised machine learning powers both\nstate-of-the-art deep learning models and a wide array of traditional ML\nmodels still widely employed across industries.\n\n  * Regression models predict continuous values, such as price, duration, temperature or size. Examples of traditional regression algorithms include linear regression, polynomial regression and state space models.\n  * Classification models predict discrete values, such as the category (or class) a data point belongs to, a binary decision or a specific action to be taken. Examples of traditional classification algorithms include support vector machines (SVMs), Na\u00efve Bayes and logistic regression.\n  * Many supervised ML algorithms can be used for either task. For instance, the output of what\u2019s nominally a regression algorithm can subsequently be used to inform a classification prediction.\n\nTo be measured and optimized for accuracy, a model\u2019s outputs must be compared\nto a ground truth: the ideal, \u201ccorrect\u201d output for any given input. In\nconventional supervised learning, that ground truth is provided by labeled\ndata. An email spam detection model is trained on a dataset of emails that\nhave each been labeled as SPAM or NOT SPAM. An image segmentation model is\ntrained on images that have been annotated pixel-by-pixel. The goal of\nsupervised learning is to adjust the model\u2019s parameters until its outputs\nconsistently match the ground truth provided by those labels.\n\nEssential to supervised learning is the use of a loss function that measures\nthe divergence (\u201closs\u201d) between the model\u2019s output and the ground truth across\na batch of training inputs. The objective of supervised learning is defined\nmathematically as minimizing the output of a loss function. Once loss has been\ncomputed, various optimization algorithms\u2014most of which involve calculating\nthe derivative(s) of the loss function\u2014are used to identify parameter\nadjustments that will reduce loss.",
+            "source": "https://www.ibm.com/think/topics/machine-learning",
+            "link": null
+          },
+          {
+            "text": "</div>\n<div><div>\n    <p>Machine learning is the subset of artificial intelligence (AI) focused on algorithms that can \u201clearn\u201d the patterns of training data and, subsequently, make accurate\u00a0<em>inferences</em>\u00a0about new data. This pattern recognition ability enables machine learning models to make decisions or predictions without explicit, hard-coded instructions.</p>\n\n    \n    \n    \n    \n\n</div></div>\n<div><div>\n    <p>Machine learning has come to dominate the field of AI: it provides the backbone of most modern AI systems, from\u00a0<a href=\"https://www.ibm.com/think/topics/forecasting\">forecasting</a>\u00a0models to autonomous vehicles to\u00a0<a href=\"https://www.ibm.com/think/topics/large-language-models\">large language models (LLMs)</a>\u00a0and other\u00a0<a href=\"https://www.ibm.com/think/topics/generative-ai\">generative AI</a>\u00a0tools.</p>\n<p>The central premise of machine learning (ML) is that if you optimize a model\u2019s performance on a dataset of tasks that adequately resemble the real-world problems it will be used for\u2014through a process called\u00a0<a href=\"https://www.ibm.com/think/topics/model-training\">model training</a>\u2014the model can make accurate predictions on the\u00a0new\u00a0data it sees in its ultimate use case.</p>\n<p>Training itself is simply a means to an end:\u00a0generalization, the translation of strong performance on training data to useful results in real-world scenarios, is the fundamental goal of machine learning.\u00a0In essence, a trained model is applying patterns it learned from training data to\u00a0infer\u00a0the correct output for a real-world task: the deployment of an\u00a0<a href=\"https://www.ibm.com/think/topics/ai-model\">AI model</a>\u00a0is therefore called\u00a0<a href=\"https://www.ibm.com/think/topics/ai-inference\">AI inference</a>.</p>\n<p><a href=\"https://www.ibm.com/think/topics/deep-learning\">Deep learning</a>, the subset of machine learning driven by large\u2014or rather, \u201cdeep\u201d\u2014<a href=\"https://www.ibm.com/think/topics/neural-networks?\">artificial neural networks</a>, has emerged over the past few decades as the state-of-the-art AI model architecture across nearly every domain in which AI is used. In contrast to the explicitly defined algorithms of traditional machine learning, deep learning relies on distributed \u201cnetworks\u201d of mathematical operations that provide an unparalleled ability to learn the intricate nuances of very complex data. Because deep learning requires very large amounts of data and computational resources, its advent has coincided with the escalated importance\u00a0<a href=\"https://www.ibm.com/think/topics/gpu\">\u201cbig data\u201d</a>\u00a0and\u00a0<a href=\"https://www.ibm.com/think/topics/gpu\">graphics processing units (GPUs).\u00a0 \u00a0</a></p>\n<p>The discipline of machine learning is closely intertwined with that of\u00a0<a href=\"https://www.ibm.com/think/topics/data-science\">data science</a>. In a sense, machine learning can be understood as a collection of algorithms and techniques to automate data analysis and (more importantly) apply learnings from that analysis to the autonomous execution of relevant tasks.</p>\n<p>The origin of the term (albeit not the core concept itself) is often attributed to Arthur L. Samuel\u2019s 1959 article in\u00a0IBM Journal,\u00a0\u201cSome Studies in Machine Learning Using the Game of Checkers.\u201d In the paper\u2019s introduction, Samuel neatly articulates machine learning\u2019s ideal outcome: \u201ca computer can be programmed so that it will learn to play a better game of checkers than can be played by the person who wrote the program.\u201d<sup>1</sup></p>\n\n    \n    \n    \n    \n\n</div></div>\n<div>\n<div>\n\n    \n\n\n\n<div>\n    <div>\n\n    \n    \n    \n    <div>\n        \n        <div>\n\n<div>\n    <div>\n        <div>\n            \n    <span>\n        <p>Think Newsletter</p>\n\n    </span>\n    \n    \n\n\n\n        </div>\n\n        <div>\n            \n\n\n\n    <h3>The latest tech news, backed by expert insights</h3>",
+            "source": "https://www.ibm.com/think/topics/machine-learning",
+            "link": null
+          },
+          {
+            "text": "In\u00a0value-based\u00a0methods like Q-learning, the agent learns a\u00a0value function\u00a0that computes a score for how \u201cgood\u201d each state is, then chooses actions that lead to higher-value states. Consider a maze: a policy-based agent might learn \u201cat this corner, turn left,\u201d while a value-based agent learns a score for each position and simply moves to an adjacent position with a better score. Hybrid approaches, such as actor-critic methods, learn a value function that\u2019s then used to optimize a policy.\u00a0\u00a0</p>\n<p>In deep reinforcement learning, the policy is represented as a neural network.</p>\n\n    \n    \n    \n    \n\n</div></div>\n<div>\n\n    <h2>Deep learning</h2>\n\u00a0\n    \n        \n  \n    \n    <a></a>\n  \n\n\n\n\n\n\n\n\n\n    \n\n</div>\n<div><div>\n    <p><a href=\"https://www.ibm.com/think/topics/deep-learning\">Deep learning</a>\u00a0employs\u00a0<a href=\"https://www.ibm.com/think/topics/neural-networks\">artificial neural networks</a>\u00a0with many layers\u2014hence \u201cdeep\u201d\u2014rather than the explicitly designed algorithms of traditional machine learning. Though neural networks were introduced early in the history of machine learning, it wasn\u2019t until the late 2000s and early 2010s, enabled in part by advancements in\u00a0<a href=\"https://www.ibm.com/think/topics/gpu\">GPUs</a>, that they became dominant in most subfields of AI.</p>\n<p>Loosely inspired by the human brain, neural networks comprise interconnected layers of \u201cneurons\u201d (or\u00a0nodes), each of which performs its own mathematical operation (called an \u201cactivation function\u201d). The output of each node\u2019s activation function serves as input to each of the nodes of the following layer and so on until the final layer, where the network\u2019s final output is computed. Crucially, the activation functions performed at each node are\u00a0nonlinear, enabling neural networks to model complex patterns and dependencies.</p>\n</div></div>\n<div><div>\n    <p>Each connection between two neurons is assigned a unique\u00a0weight: a multiplier that increases or decreases one neuron\u2019s contribution to a neuron in the following layer. These weights, along with\u00a0bias\u00a0terms between layers, are the parameters to be optimized through machine learning.</p>\n<p>The\u00a0<a href=\"https://www.ibm.com/think/topics/backpropagation\">backpropagation</a>\u00a0algorithm enables the computation of how\u00a0each individual node\u00a0contributes to the overall output of the loss function, allowing even millions or billions of model weights to be individually optimized through\u00a0<a href=\"https://www.ibm.com/think/topics/gradient-descent\">gradient descent</a>\u00a0algorithms. Because of the volume and granularity of updates required to achieve optimal results, deep learning requires very large amounts of data and computational resources compared to traditional ML.<br>\n<br>\nThat distributed structure affords deep learning models their incredible power and versatility. Imagine training data as data points scattered on a 2-dimensional graph. Essentially, traditional machine learning aims to find a single curve that runs through every one of those data points; deep learning pieces together an arbitrary number of smaller, individually adjustable lines to form the desired shape. Neural networks are\u00a0universal approximators: it has been theoretically proven that for any function, there exists\u00a0<a href=\"https://neuralnetworksanddeeplearning.com/chap4.html\">a neural network arrangement that can reproduce it</a>.\u00a0</p>\n<p>Having said that, just because something is\u00a0theoretically\u00a0possible doesn\u2019t mean it\u2019s practically achievable through existing training methods. For many years, adequate performance on certain tasks remained out of reach even for deep learning models\u2014but over time, modifications to the standard neural network architecture have unlocked new capabilities for ML models.</p>\n\n    \n    \n    \n    \n\n</div></div>\n<div>\n\n\n\n    <h3>Convolutional neural networks (CNNs)</h3>",
+            "source": "https://www.ibm.com/think/topics/machine-learning",
+            "link": null
+          }
+        ]
+      },
+      "tool_calls": null,
+      "tool_call_id": null
+    }
+  ],
+  "metadata": {}
+}

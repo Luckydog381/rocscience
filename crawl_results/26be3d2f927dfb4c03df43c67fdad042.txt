@@ -1,0 +1,607 @@
+Link: https://www.rocscience.com/help/settle3/documentation/material-properties/soil-properties
+
+All Products
+Slope Stability
+Excavation Design
+Settlement & Foundation
+Licensing
+Pricing
+Academic Bundle
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Learning Resources
+User Guides
+RSInsight
+Hoek's Corner
+Training
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Program Downloads
+Install & Activate
+License Support
+Support Policy
+Get Support
+Webinars & Courses
+Rocscience International Conference 2025
+Company
+Careers
+Contact Us
+All User Guides
+Settle3 User Guide
+Overview
+Documentation
+Tutorials
+Verification & Theory
+Settle3 Overview
+Knowledge BaseTheoryModellingResults Interpretation and DisplaySettle3 FAQs
+Theory
+Modelling
+Results Interpretation and Display
+Settle3 FAQs
+General FeaturesFile OptionsFile OptionsKeyboard ShortcutsPreferencesPrinting and Page SetupSend by E-mailViewsPlan / 3D ViewPlan View3D ViewReport GeneratorChart ViewEntering GeometryEntering CoordinatesUndo VertexDrawing Arc SegmentsDrawing CirclesMirror and CloseView LimitsSnapGridUndo / RedoProject Summary
+File OptionsFile OptionsKeyboard ShortcutsPreferencesPrinting and Page SetupSend by E-mail
+File Options
+Keyboard Shortcuts
+Preferences
+Printing and Page Setup
+Send by E-mail
+ViewsPlan / 3D ViewPlan View3D ViewReport GeneratorChart View
+Plan / 3D View
+Plan View
+3D View
+Report Generator
+Chart View
+Entering GeometryEntering CoordinatesUndo VertexDrawing Arc SegmentsDrawing CirclesMirror and CloseView LimitsSnapGrid
+Entering Coordinates
+Undo Vertex
+Drawing Arc Segments
+Drawing Circles
+Mirror and Close
+View Limits
+Snap
+Grid
+Undo / Redo
+Project Summary
+Import / ExportImportImport DXFImport ImageImport Surface Point CloudExportExport DXFExport ImageExport Data to Excel
+ImportImport DXFImport ImageImport Surface Point Cloud
+Import DXF
+Import Image
+Import Surface Point Cloud
+ExportExport DXFExport ImageExport Data to Excel
+Export DXF
+Export Image
+Export Data to Excel
+Project SettingsProject Settings OverviewStress ComputationTime-Dependent ConsolidationUnitsStagesSoil ProfilesInterpolation MethodsGroundwaterCPT AnalysisLiquefactionAdvanced Settings
+Project Settings Overview
+Stress Computation
+Time-Dependent Consolidation
+Units
+Stages
+Soil Profiles
+Interpolation Methods
+Groundwater
+CPT Analysis
+Liquefaction
+Advanced Settings
+LoadsLoads OverviewAdd LoadAdd Rectangular LoadAdd Circular LoadAdd Polygonal LoadAdd EmbankmentAdd Embankment (Cross Section)Add Conical LoadAdd Fill LoadAdd Pre-LoadAdd ExcavationAdd ExcavationExcavations and GroundwaterEdit LoadEdit LoadsDelete LoadsMove LoadsCopy LoadsEdit CoordinatesEdit PropertiesLoads from SAFEï»¿ï»¿Multiple Load ImportExport Modulus of Subgrade Reactions
+Loads Overview
+Add LoadAdd Rectangular LoadAdd Circular LoadAdd Polygonal LoadAdd EmbankmentAdd Embankment (Cross Section)Add Conical LoadAdd Fill Load
+Add Rectangular Load
+Add Circular Load
+Add Polygonal Load
+Add Embankment
+Add Embankment (Cross Section)
+Add Conical Load
+Add Fill Load
+Add Pre-Load
+Add ExcavationAdd ExcavationExcavations and Groundwater
+Add Excavation
+Excavations and Groundwater
+Edit LoadEdit LoadsDelete LoadsMove LoadsCopy LoadsEdit CoordinatesEdit Properties
+Edit Loads
+Delete Loads
+Move Loads
+Copy Loads
+Edit Coordinates
+Edit Properties
+Loads from SAFEï»¿ï»¿Multiple Load ImportExport Modulus of Subgrade Reactions
+ï»¿ï»¿Multiple Load Import
+Export Modulus of Subgrade Reactions
+GroundwaterGroundwater OverviewPiezometric LinesWater GridsPore Water Pressure FunctionAdd Wick Drain RegionSoil Groundwater PropertiesDelete Wick Drain RegionAdd Hydroconsolidation RegionDelete Hydroconsolidation Region
+Groundwater Overview
+Piezometric Lines
+Water Grids
+Pore Water Pressure Function
+Add Wick Drain Region
+Soil Groundwater Properties
+Delete Wick Drain Region
+Add Hydroconsolidation Region
+Delete Hydroconsolidation Region
+Material PropertiesMaterial Properties OverviewSoil PropertiesSoil LayersGround ImprovementDynamic CompactionStone Column DrainageSoil Drainage ConditionsHydroconsolidation Properties
+Material Properties Overview
+Soil Properties
+Soil Layers
+Ground Improvement
+Dynamic Compaction
+Stone Column Drainage
+Soil Drainage Conditions
+Hydroconsolidation Properties
+Soil ProfilesBoreholes OverviewAdd BoreholeAdd Multiple BoreholesEdit BoreholeDelete BoreholeMove BoreholeBorehole EditorEdit Borehole CoordinatesNotes on Soil ProfilesSection CreatorImport from RSLogImport Surface Point Cloud
+Boreholes Overview
+Add Borehole
+Add Multiple Boreholes
+Edit Borehole
+Delete Borehole
+Move Borehole
+Borehole Editor
+Edit Borehole Coordinates
+Notes on Soil Profiles
+Section Creator
+Import from RSLog
+Import Surface Point Cloud
+CPT AnalysisCPT OverviewAdd CPT PointImporting CPT DataCPT Soil ClassificationCPT InterpretationCPT Analysis ResultsCPT Results DisplayViewing Multiple CPTsCPT Chart ControlsRapid CPT Data ImportCPT SimulationSimulated CPT Points & Empirical Settlement AnalysisCPT Simulation SettingsArea Simulation Settings
+CPT Overview
+Add CPT Point
+Importing CPT Data
+CPT Soil Classification
+CPT InterpretationCPT Analysis ResultsCPT Results DisplayViewing Multiple CPTsCPT Chart Controls
+CPT Analysis Results
+CPT Results Display
+Viewing Multiple CPTs
+CPT Chart Controls
+Rapid CPT Data Import
+CPT SimulationSimulated CPT Points & Empirical Settlement AnalysisCPT Simulation SettingsArea Simulation Settings
+Simulated CPT Points & Empirical Settlement Analysis
+CPT Simulation Settings
+Area Simulation Settings
+Field Point GridField Point Grid OverviewNote on Field Point GridsAuto Field Point GridAdd Field Point GridDelete Field Point GridGrid PropertiesNon-Horizontal Field Points
+Field Point Grid Overview
+Note on Field Point Grids
+Auto Field Point Grid
+Add Field Point Grid
+Delete Field Point Grid
+Grid Properties
+Non-Horizontal Field Points
+QueryQuery OverviewAdd Query PointAdd Query LineAdd Query PlaneMove QueryDelete QueryQuery PropertiesQuery Display OptionsGraph QueryExport Query ResultsGraph ToolsGraph LiquefactionTime PointDifferential SettlementIsosurface
+Query Overview
+Add Query Point
+Add Query Line
+Add Query Plane
+Move Query
+Delete Query
+Query Properties
+Query Display Options
+Graph Query
+Export Query Results
+Graph Tools
+Graph Liquefaction
+Time Point
+Differential Settlement
+Isosurface
+LiquefactionLiquefaction OverviewNote on Liquefaction AnalysisLiquefaction Input DataImporting Liquefaction Input DataLiquefaction Depth CorrectionAdvanced Liquefaction OptionsLiquefaction Options - SPTLiquefaction Options - CPTLiquefaction Options - VSTLiquefaction Analysis OptionsAnalysis Methods - SPTAnalysis Methods - CPTAnalysis Methods - VSTLiquefaction Results
+Liquefaction Overview
+Note on Liquefaction Analysis
+Liquefaction Input Data
+Importing Liquefaction Input Data
+Liquefaction Depth Correction
+Advanced Liquefaction OptionsLiquefaction Options - SPTLiquefaction Options - CPTLiquefaction Options - VST
+Liquefaction Options - SPT
+Liquefaction Options - CPT
+Liquefaction Options - VST
+Liquefaction Analysis OptionsAnalysis Methods - SPTAnalysis Methods - CPTAnalysis Methods - VST
+Analysis Methods - SPT
+Analysis Methods - CPT
+Analysis Methods - VST
+Liquefaction Results
+ComputeComputeAuto ComputeBatch Compute
+Compute
+Auto Compute
+Batch Compute
+Analysis ResultsAnalysis Results OverviewAnalysis DataModulus of Subgrade ReactionUndrained Shear StrengthUser DataUser DataDefine User DataEditing User DataDeleting User Data
+Analysis Results Overview
+Analysis Data
+Modulus of Subgrade Reaction
+Undrained Shear Strength
+User DataUser DataDefine User DataEditing User DataDeleting User Data
+User Data
+Define User Data
+Editing User Data
+Deleting User Data
+Empirical Methods
+Viewing and Display OptionsView Options OverviewSidebarContour LegendDepth ControlView ControlsView Control CubeStage TabsReference StageZoom and PanData TipsResize ViewsDisplay OptionsContour OptionsAnimateRotate 3D ViewZoom to PlaneLock to Field Point GridReset ViewRuler
+View Options Overview
+Sidebar
+Contour Legend
+Depth Control
+View Controls
+View Control Cube
+Stage Tabs
+Reference Stage
+Zoom and Pan
+Data Tips
+Resize Views
+Display Options
+Contour Options
+Animate
+Rotate 3D View
+Zoom to Plane
+Lock to Field Point Grid
+Reset View
+Ruler
+Drawing ToolsDrawing Tools OverviewAdd Drawing ToolsDimensioning ToolsText BoxSoil Properties TableLineArrowRectangleCirclePolylinePolygonPencilAxesMeasureContour LabelImageEdit Drawing ToolsEdit Tools OverviewMove / Re-sizeFormat ToolCopy ToolDelete ToolsTool VisibilityScale Image
+Drawing Tools Overview
+Add Drawing ToolsDimensioning ToolsText BoxSoil Properties TableLineArrowRectangleCirclePolylinePolygonPencilAxesMeasureContour LabelImage
+Dimensioning Tools
+Text Box
+Soil Properties Table
+Line
+Arrow
+Rectangle
+Circle
+Polyline
+Polygon
+Pencil
+Axes
+Measure
+Contour Label
+Image
+Edit Drawing ToolsEdit Tools OverviewMove / Re-sizeFormat ToolCopy ToolDelete ToolsTool VisibilityScale Image
+Edit Tools Overview
+Move / Re-size
+Format Tool
+Copy Tool
+Delete Tools
+Tool Visibility
+Scale Image
+ReferencesReferencesAcknowledgements
+References
+Acknowledgements
+Settle3 Overview
+Knowledge BaseTheoryModellingResults Interpretation and DisplaySettle3 FAQs
+Theory
+Modelling
+Results Interpretation and Display
+Settle3 FAQs
+General FeaturesFile OptionsFile OptionsKeyboard ShortcutsPreferencesPrinting and Page SetupSend by E-mailViewsPlan / 3D ViewPlan View3D ViewReport GeneratorChart ViewEntering GeometryEntering CoordinatesUndo VertexDrawing Arc SegmentsDrawing CirclesMirror and CloseView LimitsSnapGridUndo / RedoProject Summary
+File OptionsFile OptionsKeyboard ShortcutsPreferencesPrinting and Page SetupSend by E-mail
+File Options
+Keyboard Shortcuts
+Preferences
+Printing and Page Setup
+Send by E-mail
+ViewsPlan / 3D ViewPlan View3D ViewReport GeneratorChart View
+Plan / 3D View
+Plan View
+3D View
+Report Generator
+Chart View
+Entering GeometryEntering CoordinatesUndo VertexDrawing Arc SegmentsDrawing CirclesMirror and CloseView LimitsSnapGrid
+Entering Coordinates
+Undo Vertex
+Drawing Arc Segments
+Drawing Circles
+Mirror and Close
+View Limits
+Snap
+Grid
+Undo / Redo
+Project Summary
+Import / ExportImportImport DXFImport ImageImport Surface Point CloudExportExport DXFExport ImageExport Data to Excel
+ImportImport DXFImport ImageImport Surface Point Cloud
+Import DXF
+Import Image
+Import Surface Point Cloud
+ExportExport DXFExport ImageExport Data to Excel
+Export DXF
+Export Image
+Export Data to Excel
+Project SettingsProject Settings OverviewStress ComputationTime-Dependent ConsolidationUnitsStagesSoil ProfilesInterpolation MethodsGroundwaterCPT AnalysisLiquefactionAdvanced Settings
+Project Settings Overview
+Stress Computation
+Time-Dependent Consolidation
+Units
+Stages
+Soil Profiles
+Interpolation Methods
+Groundwater
+CPT Analysis
+Liquefaction
+Advanced Settings
+LoadsLoads OverviewAdd LoadAdd Rectangular LoadAdd Circular LoadAdd Polygonal LoadAdd EmbankmentAdd Embankment (Cross Section)Add Conical LoadAdd Fill LoadAdd Pre-LoadAdd ExcavationAdd ExcavationExcavations and GroundwaterEdit LoadEdit LoadsDelete LoadsMove LoadsCopy LoadsEdit CoordinatesEdit PropertiesLoads from SAFEï»¿ï»¿Multiple Load ImportExport Modulus of Subgrade Reactions
+Loads Overview
+Add LoadAdd Rectangular LoadAdd Circular LoadAdd Polygonal LoadAdd EmbankmentAdd Embankment (Cross Section)Add Conical LoadAdd Fill Load
+Add Rectangular Load
+Add Circular Load
+Add Polygonal Load
+Add Embankment
+Add Embankment (Cross Section)
+Add Conical Load
+Add Fill Load
+Add Pre-Load
+Add ExcavationAdd ExcavationExcavations and Groundwater
+Add Excavation
+Excavations and Groundwater
+Edit LoadEdit LoadsDelete LoadsMove LoadsCopy LoadsEdit CoordinatesEdit Properties
+Edit Loads
+Delete Loads
+Move Loads
+Copy Loads
+Edit Coordinates
+Edit Properties
+Loads from SAFEï»¿ï»¿Multiple Load ImportExport Modulus of Subgrade Reactions
+ï»¿ï»¿Multiple Load Import
+Export Modulus of Subgrade Reactions
+GroundwaterGroundwater OverviewPiezometric LinesWater GridsPore Water Pressure FunctionAdd Wick Drain RegionSoil Groundwater PropertiesDelete Wick Drain RegionAdd Hydroconsolidation RegionDelete Hydroconsolidation Region
+Groundwater Overview
+Piezometric Lines
+Water Grids
+Pore Water Pressure Function
+Add Wick Drain Region
+Soil Groundwater Properties
+Delete Wick Drain Region
+Add Hydroconsolidation Region
+Delete Hydroconsolidation Region
+Material PropertiesMaterial Properties OverviewSoil PropertiesSoil LayersGround ImprovementDynamic CompactionStone Column DrainageSoil Drainage ConditionsHydroconsolidation Properties
+Material Properties Overview
+Soil Properties
+Soil Layers
+Ground Improvement
+Dynamic Compaction
+Stone Column Drainage
+Soil Drainage Conditions
+Hydroconsolidation Properties
+Soil ProfilesBoreholes OverviewAdd BoreholeAdd Multiple BoreholesEdit BoreholeDelete BoreholeMove BoreholeBorehole EditorEdit Borehole CoordinatesNotes on Soil ProfilesSection CreatorImport from RSLogImport Surface Point Cloud
+Boreholes Overview
+Add Borehole
+Add Multiple Boreholes
+Edit Borehole
+Delete Borehole
+Move Borehole
+Borehole Editor
+Edit Borehole Coordinates
+Notes on Soil Profiles
+Section Creator
+Import from RSLog
+Import Surface Point Cloud
+CPT AnalysisCPT OverviewAdd CPT PointImporting CPT DataCPT Soil ClassificationCPT InterpretationCPT Analysis ResultsCPT Results DisplayViewing Multiple CPTsCPT Chart ControlsRapid CPT Data ImportCPT SimulationSimulated CPT Points & Empirical Settlement AnalysisCPT Simulation SettingsArea Simulation Settings
+CPT Overview
+Add CPT Point
+Importing CPT Data
+CPT Soil Classification
+CPT InterpretationCPT Analysis ResultsCPT Results DisplayViewing Multiple CPTsCPT Chart Controls
+CPT Analysis Results
+CPT Results Display
+Viewing Multiple CPTs
+CPT Chart Controls
+Rapid CPT Data Import
+CPT SimulationSimulated CPT Points & Empirical Settlement AnalysisCPT Simulation SettingsArea Simulation Settings
+Simulated CPT Points & Empirical Settlement Analysis
+CPT Simulation Settings
+Area Simulation Settings
+Field Point GridField Point Grid OverviewNote on Field Point GridsAuto Field Point GridAdd Field Point GridDelete Field Point GridGrid PropertiesNon-Horizontal Field Points
+Field Point Grid Overview
+Note on Field Point Grids
+Auto Field Point Grid
+Add Field Point Grid
+Delete Field Point Grid
+Grid Properties
+Non-Horizontal Field Points
+QueryQuery OverviewAdd Query PointAdd Query LineAdd Query PlaneMove QueryDelete QueryQuery PropertiesQuery Display OptionsGraph QueryExport Query ResultsGraph ToolsGraph LiquefactionTime PointDifferential SettlementIsosurface
+Query Overview
+Add Query Point
+Add Query Line
+Add Query Plane
+Move Query
+Delete Query
+Query Properties
+Query Display Options
+Graph Query
+Export Query Results
+Graph Tools
+Graph Liquefaction
+Time Point
+Differential Settlement
+Isosurface
+LiquefactionLiquefaction OverviewNote on Liquefaction AnalysisLiquefaction Input DataImporting Liquefaction Input DataLiquefaction Depth CorrectionAdvanced Liquefaction OptionsLiquefaction Options - SPTLiquefaction Options - CPTLiquefaction Options - VSTLiquefaction Analysis OptionsAnalysis Methods - SPTAnalysis Methods - CPTAnalysis Methods - VSTLiquefaction Results
+Liquefaction Overview
+Note on Liquefaction Analysis
+Liquefaction Input Data
+Importing Liquefaction Input Data
+Liquefaction Depth Correction
+Advanced Liquefaction OptionsLiquefaction Options - SPTLiquefaction Options - CPTLiquefaction Options - VST
+Liquefaction Options - SPT
+Liquefaction Options - CPT
+Liquefaction Options - VST
+Liquefaction Analysis OptionsAnalysis Methods - SPTAnalysis Methods - CPTAnalysis Methods - VST
+Analysis Methods - SPT
+Analysis Methods - CPT
+Analysis Methods - VST
+Liquefaction Results
+ComputeComputeAuto ComputeBatch Compute
+Compute
+Auto Compute
+Batch Compute
+Analysis ResultsAnalysis Results OverviewAnalysis DataModulus of Subgrade ReactionUndrained Shear StrengthUser DataUser DataDefine User DataEditing User DataDeleting User Data
+Analysis Results Overview
+Analysis Data
+Modulus of Subgrade Reaction
+Undrained Shear Strength
+User DataUser DataDefine User DataEditing User DataDeleting User Data
+User Data
+Define User Data
+Editing User Data
+Deleting User Data
+Empirical Methods
+Viewing and Display OptionsView Options OverviewSidebarContour LegendDepth ControlView ControlsView Control CubeStage TabsReference StageZoom and PanData TipsResize ViewsDisplay OptionsContour OptionsAnimateRotate 3D ViewZoom to PlaneLock to Field Point GridReset ViewRuler
+View Options Overview
+Sidebar
+Contour Legend
+Depth Control
+View Controls
+View Control Cube
+Stage Tabs
+Reference Stage
+Zoom and Pan
+Data Tips
+Resize Views
+Display Options
+Contour Options
+Animate
+Rotate 3D View
+Zoom to Plane
+Lock to Field Point Grid
+Reset View
+Ruler
+Drawing ToolsDrawing Tools OverviewAdd Drawing ToolsDimensioning ToolsText BoxSoil Properties TableLineArrowRectangleCirclePolylinePolygonPencilAxesMeasureContour LabelImageEdit Drawing ToolsEdit Tools OverviewMove / Re-sizeFormat ToolCopy ToolDelete ToolsTool VisibilityScale Image
+Drawing Tools Overview
+Add Drawing ToolsDimensioning ToolsText BoxSoil Properties TableLineArrowRectangleCirclePolylinePolygonPencilAxesMeasureContour LabelImage
+Dimensioning Tools
+Text Box
+Soil Properties Table
+Line
+Arrow
+Rectangle
+Circle
+Polyline
+Polygon
+Pencil
+Axes
+Measure
+Contour Label
+Image
+Edit Drawing ToolsEdit Tools OverviewMove / Re-sizeFormat ToolCopy ToolDelete ToolsTool VisibilityScale Image
+Edit Tools Overview
+Move / Re-size
+Format Tool
+Copy Tool
+Delete Tools
+Tool Visibility
+Scale Image
+ReferencesReferencesAcknowledgements
+References
+Acknowledgements
+Soil Properties
+To define soil properties:
+SelectDefine Soil Propertiesfrom theSoilstab.
+Enter the soil properties in theSoil Propertiesdialog. For each material:
+Enter the soil name and unit weight.
+Enter the k0 for the soil (used for calculation of horizontal xx and yy geostatic stress).
+Enter Poisson's ratio if applicable (see below for details).
+You can use the checkboxes to enable or disable the input for Immediate Settlement, Primary Consolidation or Secondary Consolidation. If a checkbox is selected, then the corresponding settlement type will be computed for that material. If a checkbox is NOT selected, then the corresponding settlement type will not be computed for that material.
+Specify Datum Dependency, if applicable.
+If you need assistance with input data values, you can select thePickbutton which is available beside the input edit box for most material parameters (see below for details).
+If you are using the Multiple Layerstress computationmethod, then you can define the elastic modulus of the soil by selecting theLayer Modulusbutton (see below for details).
+You can specify undrained shear strength parameters by clicking on theUndrained Shear Strengthbutton
+If your model includes Wick Drains, you can define horizontal flow parameters by selecting theWick Drainsbutton (see below for details).
+If your model includes Liquefaction, you can define the Fines Content (%) and D50 values by selecting theLiquefactionbutton. (see below for details).
+When you are finished defining soil properties, select OK in the Soil Properties dialog.
+After soil properties have been defined, the properties are assigned to the soil layers of your model in theSoil Layersdialog.
+For detailed information on the soil properties and their implementation, definitions and typical values, see the following documents:
+Settle3 Theory Manual
+Settle3 Material Parameter Definitions
+Settle3 Material Parameter Values
+Poisson's Ratio
+Although Poisson's Ratio can always be entered in the Soil Properties dialog, it is only applicable if you are using one or more of the following analysis options inSettle3:
+Mean 3D stress(Project Settings > Advanced)
+Multiple Layer or Westergaardstress computationmethods (Project Settings > General)
+Rigidload type(Circular, Rectangular or Polygonal Loads)
+If you are not using any of the above options, then Poisson's Ratio will have no effect on the analysis (e.g. if you are using Boussinesq stress computation, considering vertical stress only, and using flexible loads, Poisson's Ratio does not enter into the analysis).
+Datum Dependency
+To define properties which vary by depth, go to the Datum Dependency tab and check the option ON.
+You can turn on datum-dependency for any defined parameter. Three datum methods are available: Bottom, Rate of Change, and Rate of Change with Cutoff.
+Bottom
+In this case, all applicable parameters can have a Top and a Bottom value defined (i.e. the value of the parameter at the top of a soil layer and the bottom of a soil layer). The top value is pulled from the input text box for the parameter in the appropriate tab (ie. from the Immediate Settlement, Primary Consolidation, and Secondary Consolidation tabs). The bottom value is entered in theValuecolumn. A linear variation is assumed between the top and bottom values.
+Rate of Change
+In this case, the rate of change is defined in theValuecolumn. A positive or negative rate of change can be defined, and the value at a specific depth is calculated as:
+
+Rate of Change with Cutoff
+The value with depth is calculated the same as in the above option. If the calculated value is outside of the cutoff value, the property value is set to the cutoff value.
+Stage Factors
+Any settlement parameter can be staged. The material properties are updated at the beginning of each stage.
+Property Assist Dialogs
+For most of the material input parameters in the Soil Properties dialog, you will notice aPickicon beside the input edit box. If you select this button, you will see a dialog with published test results for a variety of soil types. This allows you to obtain reasonable estimates of parameter values, if you do not have your own analysis data.
+Simply click on the most appropriate material listed in the dialog, and a corresponding value (or average value) will be loaded into the edit box of the dialog. Select OK and this value will be automatically entered in the Soil Properties dialog.
+Liquefaction
+TheLiquefactionoption allows you to define the Fines Content (%), and D50 (mm) value of the soil. There is also theProne to Liquefactioncheckbox, which is used to indicate whether a particular material should be included in the liquefaction analysis.
+Undrained Shear Strength
+TheUndrained Shear Strengthoption allows you to define the parameters used to calculate undrained shear strength. This is a post-processing feature only. The settlement calculations are not affected by the undrained shear strength.
+The equation for undrained shear strength is:
+
+In the Undrained Shear Strength dialog, you can specify the following parameters: A, S, m.
+Layer Modulus
+TheLayer Modulusoption allows you to define the elastic modulus of the soil, if you are using the Multiple Layerstress computationmethod. The Multiple Layer stress computation method requires a value of elastic modulus for each soil layer.
+To define the Layer Modulus, select theLayer Modulusbutton. You will see another dialog which gives you three options for defining the layer modulus E for the soil type:
+The first option allows you to enter a value of E directly.
+The second option will set E equal to the value of Es which is entered for Immediate Settlement. This option is only enabled if the Immediate Settlement checkbox is selected in the Soil Properties dialog.
+The third option will calculate E from the value of Cc entered for Primary Consolidation.
+Wick Drains
+TheWick Drainsoption allows you to define the horizontal flow properties of each soil type, if you have defined awick drain region. Horizontal flow is defined as a ratio, with respect to the vertical flow.
+To define the horizontal flow, select theWick Drainsbutton. You will see another dialog which gives you two options for defining the horizontal flow for the soil type:
+Ratio of horizontal to vertical coefficient of consolidation: Ch/Cv
+Ratio of horizontal to vertical permeability: Kh/Kv
+Right-Click Shortcut
+In the3D View, the Soil Properties and Soil Layers dialogs can be accessed with a right-click shortcut:
+Right-click on a soil layer in the 3D View representation of your soil column profile.
+SelectEdit Soil LayerorEdit Soil Propertyto access the soil layer or soil property dialogs.
+Unlock instant, expert engineering insights right now, 24/7 with RSInsight.
+Founded in 1996, Rocscience is a world leader in developing 2D and 3D software for civil, mining, and geotechnical engineers. As engineers ourselves, we know the importance of having reliable and easy-to-use software. Thatâs why we constantly develop and refine our programs to make expert solutions that work for you.
+Slope Stability
+Excavation Design
+Settlement & Foundation
+All Products
+Plans & Licenses
+Pricing Table
+Academic Bundle
+Free Trial
+Resources
+User Guides
+Hoek's Corner
+Training
+RocNews
+Program Downloads
+Install & Activate
+License Support
+Support Policy
+Get Support
+Company
+Careers
+Contact Us
+DIANA
+3GSM
+2Si

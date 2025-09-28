@@ -1,0 +1,191 @@
+{
+  "session_id": "39df227a-91b6-4a42-8aaa-31c9c4877116",
+  "user_id": "test_user",
+  "status": "active",
+  "created_at": "2025-09-27 09:57:44.108919",
+  "updated_at": "2025-09-27 10:29:48.161815",
+  "expires_at": "2025-09-28 09:57:44.108943",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are a helpful AI assistant specializing in geotechnical engineering. You can help with calculations, provide information from documentation, and answer questions about settlement analysis, bearing capacity, and other geotechnical topics.",
+      "timestamp": "2025-09-27 09:57:44.109075",
+      "metadata": {},
+      "tool_calls": null,
+      "tool_call_id": null
+    },
+    {
+      "role": "user",
+      "content": "Tell me about settlement analysis methods",
+      "timestamp": "2025-09-27 09:58:15.606460",
+      "metadata": {},
+      "tool_calls": null,
+      "tool_call_id": null
+    },
+    {
+      "role": "assistant",
+      "content": "Settlement analysis is a crucial aspect of geotechnical engineering, focusing on predicting the amount of vertical displacement a structure will undergo due to the applied loads on the supporting soil. There are several methods for estimating settlement, each with its own set of assumptions and applicability:\n\n1.  **Immediate Settlement (Elastic Settlement):** This type of settlement occurs immediately upon application of the load, primarily in granular soils and unsaturated cohesive soils. It's based on the theory of elasticity and uses parameters like Young's modulus and Poisson's ratio of the soil. The `calculate_settlement` tool I have access to uses a simplified elastic method for calculating immediate settlement.\n\n2.  **Consolidation Settlement:** This settlement occurs over time in saturated cohesive soils due to the expulsion of water from the soil voids. It's typically divided into:\n    *   **Primary Consolidation:** Settlement due to the dissipation of excess pore water pressure.\n    *   **Secondary Consolidation (Creep):** Settlement that occurs after primary consolidation is complete, due to the plastic deformation of the soil structure.\n\n3.  **Empirical Methods:** These methods are based on observed settlement data and correlations with soil properties. They are often used for specific soil types or geological conditions.\n\nThe choice of method depends on the soil type, loading conditions, and the required accuracy of the settlement prediction. For example, immediate settlement is suitable for sandy soils, while consolidation settlement is more appropriate for clayey soils. Detailed site investigation and laboratory testing are essential for determining the appropriate soil parameters for accurate settlement analysis.\n",
+      "timestamp": "2025-09-27 09:58:35.858461",
+      "metadata": {
+        "tool_calls_made": [],
+        "tool_calls_detailed": [],
+        "rag_context_used": true,
+        "processing_time": 5.018941,
+        "sources": [
+          {
+            "content": "This document covers slope stability analysis methods and their applications in geotechnical engineering.\n\nSlope stability analysis is crucial for assessing the safety of natural and constructed slopes. The analysis involves determining the factor of safety against failure.\n\nCommon Analysis Methods:\n\n1. Limit Equilibrium Methods:\n- Method of slices (Fellenius, Bishop, Spencer)\n- Janbu's method\n- Morgenstern-Price method\n\n2. Finite Element Analysis:\n- Stress-deformation analysis\n- Progressive failure modeling\n- Advanced constitutive models\n\n3. Probabilistic Analysis:\n- Monte Carlo simulation\n- Reliability-based design\n- Risk assessment\n\nFactors Affecting Slope Stability:\n- Soil properties (strength, density)\n- Groundwater conditions\n- External loads\n- Seismic forces\n- Weathering and erosion\n\nThe choice of analysis method depends on the complexity of the problem and available soil parameters.",
+            "source": "uploaded_test_file_3.txt",
+            "score": -4.58726692199707,
+            "metadata": {
+              "title": "Document",
+              "source_type": "uploaded_file",
+              "link": null
+            }
+          },
+          {
+            "content": "This document covers slope stability analysis methods and their applications in geotechnical engineering.\n\nSlope stability analysis is crucial for assessing the safety of natural and constructed slopes. The analysis involves determining the factor of safety against failure.\n\nCommon Analysis Methods:\n\n1. Limit Equilibrium Methods:\n- Method of slices (Fellenius, Bishop, Spencer)\n- Janbu's method\n- Morgenstern-Price method\n\n2. Finite Element Analysis:\n- Stress-deformation analysis\n- Progressive failure modeling\n- Advanced constitutive models\n\n3. Probabilistic Analysis:\n- Monte Carlo simulation\n- Reliability-based design\n- Risk assessment\n\nFactors Affecting Slope Stability:\n- Soil properties (strength, density)\n- Groundwater conditions\n- External loads\n- Seismic forces\n- Weathering and erosion\n\nThe choice of analysis method depends on the complexity of the problem and available soil parameters.",
+            "source": "uploaded_test_file_3.txt",
+            "score": -4.58726692199707,
+            "metadata": {
+              "title": "Document",
+              "source_type": "uploaded_file",
+              "link": null
+            }
+          },
+          {
+            "content": "Foundation engineering deals with the analysis and design of foundations for structures. This document provides an overview of different foundation types and their applications.\n\nTypes of Foundations:\n\nShallow Foundations:\n- Spread footings (isolated, combined, strap)\n- Mat or raft foundations\n- Wall footings\n\nDeep Foundations:\n- Driven piles (concrete, steel, timber)\n- Drilled shafts (caissons)\n- Micropiles\n\nDesign Considerations:\n- Bearing capacity analysis\n- Settlement calculations\n- Lateral resistance\n- Construction methods\n- Environmental factors\n\nFoundation selection depends on soil conditions, structural loads, environmental constraints, and economic factors.",
+            "source": "uploaded_test_file_2.txt",
+            "score": -5.331589698791504,
+            "metadata": {
+              "title": "Document",
+              "source_type": "uploaded_file",
+              "link": "https://example.com/geotechnical/foundations"
+            }
+          }
+        ]
+      },
+      "tool_calls": null,
+      "tool_call_id": null
+    },
+    {
+      "role": "user",
+      "content": "can you tell me the contact information of rocscience",
+      "timestamp": "2025-09-27 10:13:49.069735",
+      "metadata": {},
+      "tool_calls": null,
+      "tool_call_id": null
+    },
+    {
+      "role": "assistant",
+      "content": "I am sorry, but I do not have the contact information for rocscience.\n",
+      "timestamp": "2025-09-27 10:14:04.542109",
+      "metadata": {
+        "tool_calls_made": [],
+        "tool_calls_detailed": [],
+        "rag_context_used": true,
+        "processing_time": 2.670089,
+        "sources": [
+          {
+            "content": "Consolidation analysis is essential for predicting time-dependent settlement in saturated clay soils.\n\nOne-Dimensional Consolidation Theory:\nDeveloped by Terzaghi, this theory describes the process of volume change in saturated soils due to the expulsion of water from void spaces.\n\nKey Parameters:\n- Coefficient of consolidation (cv)\n- Compression index (Cc)\n- Recompression index (Cr)\n- Preconsolidation pressure (\u03c3'p)\n- Void ratio (e)\n\nSettlement Calculation:\nPrimary consolidation settlement can be calculated using:\nSc = (Cc/(1+e0)) * H * log((\u03c3'0 + \u0394\u03c3')/\u03c3'0)\n\nWhere:\n- Sc = consolidation settlement\n- H = thickness of compressible layer\n- e0 = initial void ratio\n- \u03c3'0 = initial effective stress\n- \u0394\u03c3' = stress increase\n\nTime Rate of Settlement:\nThe time factor (Tv) relates the degree of consolidation to elapsed time:\nTv = cv*t/H\u00b2\n\nThis theory is fundamental for predicting long-term settlement behavior of structures on clay deposits.",
+            "source": "directory_consolidation.txt",
+            "score": -11.242647171020508,
+            "metadata": {
+              "title": "Document",
+              "source_type": "directory_upload",
+              "link": "https://example.com/geotechnical/consolidation"
+            }
+          },
+          {
+            "content": "Retaining wall design involves analysis of earth pressures and structural stability.\n\nTypes of Retaining Walls:\n1. Gravity walls - rely on self-weight for stability\n2. Cantilever walls - reinforced concrete with base slab\n3. Counterfort walls - additional support ribs\n4. Anchored walls - tied back with soil anchors or rock bolts\n\nEarth Pressure Theories:\nActive Earth Pressure (Rankine):\nPa = 0.5 * \u03b3 * H\u00b2 * Ka\n\nWhere:\n- Pa = active earth pressure\n- \u03b3 = unit weight of soil\n- H = height of wall\n- Ka = coefficient of active earth pressure = tan\u00b2(45\u00b0 - \u03c6/2)\n\nPassive Earth Pressure (Rankine):\nPp = 0.5 * \u03b3 * H\u00b2 * Kp\n\nWhere:\n- Kp = coefficient of passive earth pressure = tan\u00b2(45\u00b0 + \u03c6/2)\n\nDesign Considerations:\n- Overturning stability (Factor of Safety > 2.0)\n- Sliding stability (Factor of Safety > 1.5)\n- Bearing capacity of foundation soil\n- Settlement analysis\n- Drainage behind wall to prevent hydrostatic pressure\n\nProper design ensures long-term stability and prevents costly failures.",
+            "source": "directory_retaining_walls.txt",
+            "score": -11.311775207519531,
+            "metadata": {
+              "title": "Document",
+              "source_type": "directory_upload",
+              "link": "https://example.com/geotechnical/retaining-walls"
+            }
+          },
+          {
+            "content": "This document covers fundamental concepts in soil mechanics including soil classification, consolidation theory, and shear strength analysis.\n\nSoil mechanics is the branch of mechanics that deals with the behavior of soils when they are subjected to force fields and flow of fluids through them. The study includes:\n\n1. Physical Properties of Soils\n- Grain size distribution\n- Plasticity characteristics\n- Density and void ratio\n- Permeability\n\n2. Stress and Strain Relationships\n- Effective stress principle\n- Consolidation behavior\n- Stress distribution in soil masses\n\n3. Shear Strength of Soils\n- Mohr-Coulomb failure criterion\n- Drained and undrained conditions\n- Laboratory testing methods\n\nThis knowledge is essential for foundation design, slope stability analysis, and earth structure construction.",
+            "source": "uploaded_test_file_1.txt",
+            "score": -11.314888000488281,
+            "metadata": {
+              "title": "Document",
+              "source_type": "uploaded_file",
+              "link": "https://example.com/geotechnical/soil-mechanics"
+            }
+          }
+        ]
+      },
+      "tool_calls": null,
+      "tool_call_id": null
+    },
+    {
+      "role": "user",
+      "content": "can you tell me the contact information of rocscience",
+      "timestamp": "2025-09-27 10:16:38.774530",
+      "metadata": {},
+      "tool_calls": null,
+      "tool_call_id": null
+    },
+    {
+      "role": "assistant",
+      "content": "I am sorry, but I do not have the contact information for rocscience.\n",
+      "timestamp": "2025-09-27 10:16:42.900573",
+      "metadata": {
+        "tool_calls_made": [],
+        "tool_calls_detailed": [],
+        "rag_context_used": true,
+        "processing_time": 2.443353,
+        "sources": []
+      },
+      "tool_calls": null,
+      "tool_call_id": null
+    },
+    {
+      "role": "user",
+      "content": "hello",
+      "timestamp": "2025-09-27 10:26:44.168104",
+      "metadata": {},
+      "tool_calls": null,
+      "tool_call_id": null
+    },
+    {
+      "role": "assistant",
+      "content": "Hello! How can I help you with your geotechnical engineering questions today?\n",
+      "timestamp": "2025-09-27 10:26:59.331760",
+      "metadata": {
+        "tool_calls_made": [],
+        "tool_calls_detailed": [],
+        "rag_context_used": true,
+        "processing_time": 2.886449,
+        "sources": []
+      },
+      "tool_calls": null,
+      "tool_call_id": null
+    },
+    {
+      "role": "user",
+      "content": "can you tell me the contact information of rocscience",
+      "timestamp": "2025-09-27 10:29:41.847397",
+      "metadata": {},
+      "tool_calls": null,
+      "tool_call_id": null
+    },
+    {
+      "role": "assistant",
+      "content": "I am sorry, I cannot provide contact information for Rocscience. I do not have access to external websites or personal data.\n",
+      "timestamp": "2025-09-27 10:29:48.161788",
+      "metadata": {
+        "tool_calls_made": [],
+        "tool_calls_detailed": [],
+        "rag_context_used": true,
+        "processing_time": 3.269326,
+        "sources": []
+      },
+      "tool_calls": null,
+      "tool_call_id": null
+    }
+  ],
+  "metadata": {}
+}

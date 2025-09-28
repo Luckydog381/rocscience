@@ -1,0 +1,39 @@
+# FastAPI and web framework
+fastapi[standard]
+uvicorn
+python-multipart
+
+# LlamaIndex for RAG
+llama-index
+llama-index-vector-stores-qdrant
+llama-index-embeddings-google-genai
+llama-index-llms-google-genai
+
+# Qdrant vector database
+qdrant-client
+fastembed  # Required for hybrid search (BM25 + cosine similarity)
+
+# Web scraping and document processing
+beautifulsoup4
+requests
+aiohttp
+html2text
+crawl4ai
+
+# Reranking (optional)
+sentence-transformers
+
+# Scientific computing for calculations
+numpy
+scipy
+pandas
+
+# Environment and configuration
+python-dotenv
+pydantic
+pydantic-settings
+
+# Development and testing
+pytest
+pytest-asyncio
+httpx
