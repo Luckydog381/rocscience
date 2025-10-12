@@ -1,0 +1,706 @@
+Link: https://www.rocscience.com/help/settle3/documentation/cpt-analysis/cpt-simulation/area-simulation-settings
+
+All Products
+Slope Stability
+Excavation Design
+Settlement & Foundation
+Licensing
+Pricing
+Academic Bundle
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Learning Resources
+User Guides
+RSInsight
+Hoek's Corner
+Training
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Program Downloads
+Install & Activate
+License Support
+Support Policy
+Get Support
+Webinars & Courses
+Rocscience International Conference 2025
+Company
+Careers
+Contact Us
+All User Guides
+Settle3 User Guide
+Overview
+Documentation
+Tutorials
+Verification & Theory
+Settle3 Overview
+Knowledge BaseTheoryModellingResults Interpretation and DisplaySettle3 FAQs
+Theory
+Modelling
+Results Interpretation and Display
+Settle3 FAQs
+General FeaturesFile OptionsFile OptionsKeyboard ShortcutsPreferencesPrinting and Page SetupSend by E-mailViewsPlan / 3D ViewPlan View3D ViewReport GeneratorChart ViewEntering GeometryEntering CoordinatesUndo VertexDrawing Arc SegmentsDrawing CirclesMirror and CloseView LimitsSnapGridUndo / RedoProject Summary
+File OptionsFile OptionsKeyboard ShortcutsPreferencesPrinting and Page SetupSend by E-mail
+File Options
+Keyboard Shortcuts
+Preferences
+Printing and Page Setup
+Send by E-mail
+ViewsPlan / 3D ViewPlan View3D ViewReport GeneratorChart View
+Plan / 3D View
+Plan View
+3D View
+Report Generator
+Chart View
+Entering GeometryEntering CoordinatesUndo VertexDrawing Arc SegmentsDrawing CirclesMirror and CloseView LimitsSnapGrid
+Entering Coordinates
+Undo Vertex
+Drawing Arc Segments
+Drawing Circles
+Mirror and Close
+View Limits
+Snap
+Grid
+Undo / Redo
+Project Summary
+Import / ExportImportImport DXFImport ImageImport Surface Point CloudExportExport DXFExport ImageExport Data to Excel
+ImportImport DXFImport ImageImport Surface Point Cloud
+Import DXF
+Import Image
+Import Surface Point Cloud
+ExportExport DXFExport ImageExport Data to Excel
+Export DXF
+Export Image
+Export Data to Excel
+Project SettingsProject Settings OverviewStress ComputationTime-Dependent ConsolidationUnitsStagesSoil ProfilesInterpolation MethodsGroundwaterCPT AnalysisLiquefactionAdvanced Settings
+Project Settings Overview
+Stress Computation
+Time-Dependent Consolidation
+Units
+Stages
+Soil Profiles
+Interpolation Methods
+Groundwater
+CPT Analysis
+Liquefaction
+Advanced Settings
+LoadsLoads OverviewAdd LoadAdd Rectangular LoadAdd Circular LoadAdd Polygonal LoadAdd EmbankmentAdd Embankment (Cross Section)Add Conical LoadAdd Fill LoadAdd Pre-LoadAdd ExcavationAdd ExcavationExcavations and GroundwaterEdit LoadEdit LoadsDelete LoadsMove LoadsCopy LoadsEdit CoordinatesEdit PropertiesLoads from SAFEï»¿ï»¿Multiple Load ImportExport Modulus of Subgrade Reactions
+Loads Overview
+Add LoadAdd Rectangular LoadAdd Circular LoadAdd Polygonal LoadAdd EmbankmentAdd Embankment (Cross Section)Add Conical LoadAdd Fill Load
+Add Rectangular Load
+Add Circular Load
+Add Polygonal Load
+Add Embankment
+Add Embankment (Cross Section)
+Add Conical Load
+Add Fill Load
+Add Pre-Load
+Add ExcavationAdd ExcavationExcavations and Groundwater
+Add Excavation
+Excavations and Groundwater
+Edit LoadEdit LoadsDelete LoadsMove LoadsCopy LoadsEdit CoordinatesEdit Properties
+Edit Loads
+Delete Loads
+Move Loads
+Copy Loads
+Edit Coordinates
+Edit Properties
+Loads from SAFEï»¿ï»¿Multiple Load ImportExport Modulus of Subgrade Reactions
+ï»¿ï»¿Multiple Load Import
+Export Modulus of Subgrade Reactions
+GroundwaterGroundwater OverviewPiezometric LinesWater GridsPore Water Pressure FunctionAdd Wick Drain RegionSoil Groundwater PropertiesDelete Wick Drain RegionAdd Hydroconsolidation RegionDelete Hydroconsolidation Region
+Groundwater Overview
+Piezometric Lines
+Water Grids
+Pore Water Pressure Function
+Add Wick Drain Region
+Soil Groundwater Properties
+Delete Wick Drain Region
+Add Hydroconsolidation Region
+Delete Hydroconsolidation Region
+Material PropertiesMaterial Properties OverviewSoil PropertiesSoil LayersGround ImprovementDynamic CompactionStone Column DrainageSoil Drainage ConditionsHydroconsolidation Properties
+Material Properties Overview
+Soil Properties
+Soil Layers
+Ground Improvement
+Dynamic Compaction
+Stone Column Drainage
+Soil Drainage Conditions
+Hydroconsolidation Properties
+Soil ProfilesBoreholes OverviewAdd BoreholeAdd Multiple BoreholesEdit BoreholeDelete BoreholeMove BoreholeBorehole EditorEdit Borehole CoordinatesNotes on Soil ProfilesSection CreatorImport from RSLogImport Surface Point Cloud
+Boreholes Overview
+Add Borehole
+Add Multiple Boreholes
+Edit Borehole
+Delete Borehole
+Move Borehole
+Borehole Editor
+Edit Borehole Coordinates
+Notes on Soil Profiles
+Section Creator
+Import from RSLog
+Import Surface Point Cloud
+CPT AnalysisCPT OverviewAdd CPT PointImporting CPT DataCPT Soil ClassificationCPT InterpretationCPT Analysis ResultsCPT Results DisplayViewing Multiple CPTsCPT Chart ControlsRapid CPT Data ImportCPT SimulationSimulated CPT Points & Empirical Settlement AnalysisCPT Simulation SettingsArea Simulation Settings
+CPT Overview
+Add CPT Point
+Importing CPT Data
+CPT Soil Classification
+CPT InterpretationCPT Analysis ResultsCPT Results DisplayViewing Multiple CPTsCPT Chart Controls
+CPT Analysis Results
+CPT Results Display
+Viewing Multiple CPTs
+CPT Chart Controls
+Rapid CPT Data Import
+CPT SimulationSimulated CPT Points & Empirical Settlement AnalysisCPT Simulation SettingsArea Simulation Settings
+Simulated CPT Points & Empirical Settlement Analysis
+CPT Simulation Settings
+Area Simulation Settings
+Field Point GridField Point Grid OverviewNote on Field Point GridsAuto Field Point GridAdd Field Point GridDelete Field Point GridGrid PropertiesNon-Horizontal Field Points
+Field Point Grid Overview
+Note on Field Point Grids
+Auto Field Point Grid
+Add Field Point Grid
+Delete Field Point Grid
+Grid Properties
+Non-Horizontal Field Points
+QueryQuery OverviewAdd Query PointAdd Query LineAdd Query PlaneMove QueryDelete QueryQuery PropertiesQuery Display OptionsGraph QueryExport Query ResultsGraph ToolsGraph LiquefactionTime PointDifferential SettlementIsosurface
+Query Overview
+Add Query Point
+Add Query Line
+Add Query Plane
+Move Query
+Delete Query
+Query Properties
+Query Display Options
+Graph Query
+Export Query Results
+Graph Tools
+Graph Liquefaction
+Time Point
+Differential Settlement
+Isosurface
+LiquefactionLiquefaction OverviewNote on Liquefaction AnalysisLiquefaction Input DataImporting Liquefaction Input DataLiquefaction Depth CorrectionAdvanced Liquefaction OptionsLiquefaction Options - SPTLiquefaction Options - CPTLiquefaction Options - VSTLiquefaction Analysis OptionsAnalysis Methods - SPTAnalysis Methods - CPTAnalysis Methods - VSTLiquefaction Results
+Liquefaction Overview
+Note on Liquefaction Analysis
+Liquefaction Input Data
+Importing Liquefaction Input Data
+Liquefaction Depth Correction
+Advanced Liquefaction OptionsLiquefaction Options - SPTLiquefaction Options - CPTLiquefaction Options - VST
+Liquefaction Options - SPT
+Liquefaction Options - CPT
+Liquefaction Options - VST
+Liquefaction Analysis OptionsAnalysis Methods - SPTAnalysis Methods - CPTAnalysis Methods - VST
+Analysis Methods - SPT
+Analysis Methods - CPT
+Analysis Methods - VST
+Liquefaction Results
+ComputeComputeAuto ComputeBatch Compute
+Compute
+Auto Compute
+Batch Compute
+Analysis ResultsAnalysis Results OverviewAnalysis DataModulus of Subgrade ReactionUndrained Shear StrengthUser DataUser DataDefine User DataEditing User DataDeleting User Data
+Analysis Results Overview
+Analysis Data
+Modulus of Subgrade Reaction
+Undrained Shear Strength
+User DataUser DataDefine User DataEditing User DataDeleting User Data
+User Data
+Define User Data
+Editing User Data
+Deleting User Data
+Empirical Methods
+Viewing and Display OptionsView Options OverviewSidebarContour LegendDepth ControlView ControlsView Control CubeStage TabsReference StageZoom and PanData TipsResize ViewsDisplay OptionsContour OptionsAnimateRotate 3D ViewZoom to PlaneLock to Field Point GridReset ViewRuler
+View Options Overview
+Sidebar
+Contour Legend
+Depth Control
+View Controls
+View Control Cube
+Stage Tabs
+Reference Stage
+Zoom and Pan
+Data Tips
+Resize Views
+Display Options
+Contour Options
+Animate
+Rotate 3D View
+Zoom to Plane
+Lock to Field Point Grid
+Reset View
+Ruler
+Drawing ToolsDrawing Tools OverviewAdd Drawing ToolsDimensioning ToolsText BoxSoil Properties TableLineArrowRectangleCirclePolylinePolygonPencilAxesMeasureContour LabelImageEdit Drawing ToolsEdit Tools OverviewMove / Re-sizeFormat ToolCopy ToolDelete ToolsTool VisibilityScale Image
+Drawing Tools Overview
+Add Drawing ToolsDimensioning ToolsText BoxSoil Properties TableLineArrowRectangleCirclePolylinePolygonPencilAxesMeasureContour LabelImage
+Dimensioning Tools
+Text Box
+Soil Properties Table
+Line
+Arrow
+Rectangle
+Circle
+Polyline
+Polygon
+Pencil
+Axes
+Measure
+Contour Label
+Image
+Edit Drawing ToolsEdit Tools OverviewMove / Re-sizeFormat ToolCopy ToolDelete ToolsTool VisibilityScale Image
+Edit Tools Overview
+Move / Re-size
+Format Tool
+Copy Tool
+Delete Tools
+Tool Visibility
+Scale Image
+ReferencesReferencesAcknowledgements
+References
+Acknowledgements
+Settle3 Overview
+Knowledge BaseTheoryModellingResults Interpretation and DisplaySettle3 FAQs
+Theory
+Modelling
+Results Interpretation and Display
+Settle3 FAQs
+General FeaturesFile OptionsFile OptionsKeyboard ShortcutsPreferencesPrinting and Page SetupSend by E-mailViewsPlan / 3D ViewPlan View3D ViewReport GeneratorChart ViewEntering GeometryEntering CoordinatesUndo VertexDrawing Arc SegmentsDrawing CirclesMirror and CloseView LimitsSnapGridUndo / RedoProject Summary
+File OptionsFile OptionsKeyboard ShortcutsPreferencesPrinting and Page SetupSend by E-mail
+File Options
+Keyboard Shortcuts
+Preferences
+Printing and Page Setup
+Send by E-mail
+ViewsPlan / 3D ViewPlan View3D ViewReport GeneratorChart View
+Plan / 3D View
+Plan View
+3D View
+Report Generator
+Chart View
+Entering GeometryEntering CoordinatesUndo VertexDrawing Arc SegmentsDrawing CirclesMirror and CloseView LimitsSnapGrid
+Entering Coordinates
+Undo Vertex
+Drawing Arc Segments
+Drawing Circles
+Mirror and Close
+View Limits
+Snap
+Grid
+Undo / Redo
+Project Summary
+Import / ExportImportImport DXFImport ImageImport Surface Point CloudExportExport DXFExport ImageExport Data to Excel
+ImportImport DXFImport ImageImport Surface Point Cloud
+Import DXF
+Import Image
+Import Surface Point Cloud
+ExportExport DXFExport ImageExport Data to Excel
+Export DXF
+Export Image
+Export Data to Excel
+Project SettingsProject Settings OverviewStress ComputationTime-Dependent ConsolidationUnitsStagesSoil ProfilesInterpolation MethodsGroundwaterCPT AnalysisLiquefactionAdvanced Settings
+Project Settings Overview
+Stress Computation
+Time-Dependent Consolidation
+Units
+Stages
+Soil Profiles
+Interpolation Methods
+Groundwater
+CPT Analysis
+Liquefaction
+Advanced Settings
+LoadsLoads OverviewAdd LoadAdd Rectangular LoadAdd Circular LoadAdd Polygonal LoadAdd EmbankmentAdd Embankment (Cross Section)Add Conical LoadAdd Fill LoadAdd Pre-LoadAdd ExcavationAdd ExcavationExcavations and GroundwaterEdit LoadEdit LoadsDelete LoadsMove LoadsCopy LoadsEdit CoordinatesEdit PropertiesLoads from SAFEï»¿ï»¿Multiple Load ImportExport Modulus of Subgrade Reactions
+Loads Overview
+Add LoadAdd Rectangular LoadAdd Circular LoadAdd Polygonal LoadAdd EmbankmentAdd Embankment (Cross Section)Add Conical LoadAdd Fill Load
+Add Rectangular Load
+Add Circular Load
+Add Polygonal Load
+Add Embankment
+Add Embankment (Cross Section)
+Add Conical Load
+Add Fill Load
+Add Pre-Load
+Add ExcavationAdd ExcavationExcavations and Groundwater
+Add Excavation
+Excavations and Groundwater
+Edit LoadEdit LoadsDelete LoadsMove LoadsCopy LoadsEdit CoordinatesEdit Properties
+Edit Loads
+Delete Loads
+Move Loads
+Copy Loads
+Edit Coordinates
+Edit Properties
+Loads from SAFEï»¿ï»¿Multiple Load ImportExport Modulus of Subgrade Reactions
+ï»¿ï»¿Multiple Load Import
+Export Modulus of Subgrade Reactions
+GroundwaterGroundwater OverviewPiezometric LinesWater GridsPore Water Pressure FunctionAdd Wick Drain RegionSoil Groundwater PropertiesDelete Wick Drain RegionAdd Hydroconsolidation RegionDelete Hydroconsolidation Region
+Groundwater Overview
+Piezometric Lines
+Water Grids
+Pore Water Pressure Function
+Add Wick Drain Region
+Soil Groundwater Properties
+Delete Wick Drain Region
+Add Hydroconsolidation Region
+Delete Hydroconsolidation Region
+Material PropertiesMaterial Properties OverviewSoil PropertiesSoil LayersGround ImprovementDynamic CompactionStone Column DrainageSoil Drainage ConditionsHydroconsolidation Properties
+Material Properties Overview
+Soil Properties
+Soil Layers
+Ground Improvement
+Dynamic Compaction
+Stone Column Drainage
+Soil Drainage Conditions
+Hydroconsolidation Properties
+Soil ProfilesBoreholes OverviewAdd BoreholeAdd Multiple BoreholesEdit BoreholeDelete BoreholeMove BoreholeBorehole EditorEdit Borehole CoordinatesNotes on Soil ProfilesSection CreatorImport from RSLogImport Surface Point Cloud
+Boreholes Overview
+Add Borehole
+Add Multiple Boreholes
+Edit Borehole
+Delete Borehole
+Move Borehole
+Borehole Editor
+Edit Borehole Coordinates
+Notes on Soil Profiles
+Section Creator
+Import from RSLog
+Import Surface Point Cloud
+CPT AnalysisCPT OverviewAdd CPT PointImporting CPT DataCPT Soil ClassificationCPT InterpretationCPT Analysis ResultsCPT Results DisplayViewing Multiple CPTsCPT Chart ControlsRapid CPT Data ImportCPT SimulationSimulated CPT Points & Empirical Settlement AnalysisCPT Simulation SettingsArea Simulation Settings
+CPT Overview
+Add CPT Point
+Importing CPT Data
+CPT Soil Classification
+CPT InterpretationCPT Analysis ResultsCPT Results DisplayViewing Multiple CPTsCPT Chart Controls
+CPT Analysis Results
+CPT Results Display
+Viewing Multiple CPTs
+CPT Chart Controls
+Rapid CPT Data Import
+CPT SimulationSimulated CPT Points & Empirical Settlement AnalysisCPT Simulation SettingsArea Simulation Settings
+Simulated CPT Points & Empirical Settlement Analysis
+CPT Simulation Settings
+Area Simulation Settings
+Field Point GridField Point Grid OverviewNote on Field Point GridsAuto Field Point GridAdd Field Point GridDelete Field Point GridGrid PropertiesNon-Horizontal Field Points
+Field Point Grid Overview
+Note on Field Point Grids
+Auto Field Point Grid
+Add Field Point Grid
+Delete Field Point Grid
+Grid Properties
+Non-Horizontal Field Points
+QueryQuery OverviewAdd Query PointAdd Query LineAdd Query PlaneMove QueryDelete QueryQuery PropertiesQuery Display OptionsGraph QueryExport Query ResultsGraph ToolsGraph LiquefactionTime PointDifferential SettlementIsosurface
+Query Overview
+Add Query Point
+Add Query Line
+Add Query Plane
+Move Query
+Delete Query
+Query Properties
+Query Display Options
+Graph Query
+Export Query Results
+Graph Tools
+Graph Liquefaction
+Time Point
+Differential Settlement
+Isosurface
+LiquefactionLiquefaction OverviewNote on Liquefaction AnalysisLiquefaction Input DataImporting Liquefaction Input DataLiquefaction Depth CorrectionAdvanced Liquefaction OptionsLiquefaction Options - SPTLiquefaction Options - CPTLiquefaction Options - VSTLiquefaction Analysis OptionsAnalysis Methods - SPTAnalysis Methods - CPTAnalysis Methods - VSTLiquefaction Results
+Liquefaction Overview
+Note on Liquefaction Analysis
+Liquefaction Input Data
+Importing Liquefaction Input Data
+Liquefaction Depth Correction
+Advanced Liquefaction OptionsLiquefaction Options - SPTLiquefaction Options - CPTLiquefaction Options - VST
+Liquefaction Options - SPT
+Liquefaction Options - CPT
+Liquefaction Options - VST
+Liquefaction Analysis OptionsAnalysis Methods - SPTAnalysis Methods - CPTAnalysis Methods - VST
+Analysis Methods - SPT
+Analysis Methods - CPT
+Analysis Methods - VST
+Liquefaction Results
+ComputeComputeAuto ComputeBatch Compute
+Compute
+Auto Compute
+Batch Compute
+Analysis ResultsAnalysis Results OverviewAnalysis DataModulus of Subgrade ReactionUndrained Shear StrengthUser DataUser DataDefine User DataEditing User DataDeleting User Data
+Analysis Results Overview
+Analysis Data
+Modulus of Subgrade Reaction
+Undrained Shear Strength
+User DataUser DataDefine User DataEditing User DataDeleting User Data
+User Data
+Define User Data
+Editing User Data
+Deleting User Data
+Empirical Methods
+Viewing and Display OptionsView Options OverviewSidebarContour LegendDepth ControlView ControlsView Control CubeStage TabsReference StageZoom and PanData TipsResize ViewsDisplay OptionsContour OptionsAnimateRotate 3D ViewZoom to PlaneLock to Field Point GridReset ViewRuler
+View Options Overview
+Sidebar
+Contour Legend
+Depth Control
+View Controls
+View Control Cube
+Stage Tabs
+Reference Stage
+Zoom and Pan
+Data Tips
+Resize Views
+Display Options
+Contour Options
+Animate
+Rotate 3D View
+Zoom to Plane
+Lock to Field Point Grid
+Reset View
+Ruler
+Drawing ToolsDrawing Tools OverviewAdd Drawing ToolsDimensioning ToolsText BoxSoil Properties TableLineArrowRectangleCirclePolylinePolygonPencilAxesMeasureContour LabelImageEdit Drawing ToolsEdit Tools OverviewMove / Re-sizeFormat ToolCopy ToolDelete ToolsTool VisibilityScale Image
+Drawing Tools Overview
+Add Drawing ToolsDimensioning ToolsText BoxSoil Properties TableLineArrowRectangleCirclePolylinePolygonPencilAxesMeasureContour LabelImage
+Dimensioning Tools
+Text Box
+Soil Properties Table
+Line
+Arrow
+Rectangle
+Circle
+Polyline
+Polygon
+Pencil
+Axes
+Measure
+Contour Label
+Image
+Edit Drawing ToolsEdit Tools OverviewMove / Re-sizeFormat ToolCopy ToolDelete ToolsTool VisibilityScale Image
+Edit Tools Overview
+Move / Re-size
+Format Tool
+Copy Tool
+Delete Tools
+Tool Visibility
+Scale Image
+ReferencesReferencesAcknowledgements
+References
+Acknowledgements
+Area Simulation Settings
+Empirical Method: Schmertmann
+Controls which method of computing settlement is used after simulating CPT parameters in the space.
+The Schmertmann empirical method uses qc values which are simulated 
+
+in columns of the output space to compute settlement using an empirical 
+
+formula.
+The method uses simulated qc values, as well as soil unit weight that
+
+ can either be derived from other simulated CPT parameters, or manually 
+
+input by the user for the soil.
+More information on the specifics of Schmertmanns method can be found in theSettle3 CPT theory manual.
+Load Type: Rectangular
+Controls the shape of the simulated load which is placed above each 
+
+simulated CPT location as input to the selected empirical method.
+Length, Pressure, Width
+Further adjusts specific properties of the load which is placed above
+
+ each simulated CPT location as input to the selected empirical method.
+Number of Grid Points
+Determines the number of simulated CPT sounding locations in the 
+
+output space, roughly equally spaced populating the region drawn by the 
+
+user.
+At each point the program will simulate CPT parameters along the 
+
+depths at each simulated output space, generating the contour seen after
+
+ computation.
+Since more CPT points require more simulated output locations, the 
+
+number of selected grid points is proportional to the output simulation 
+
+time.
+Density with depth: Coarse, Medium, Fine
+Controls the number of data points that the simulation considers, greatly affecting runtime.
+The input CPT data is condensed to representative input points over a
+
+ depth range using a weighted average. The length of the range is 
+
+determined as a function of this option and the estimated vertical 
+
+correlation length of the data.
+The options correspond to specific multiples of the correlation length as follows:
+Coarse-> estimated correlation length / 2.5
+Medium-> estimated correlation length / 3.5
+Fine-> estimated correlation length / 5.5
+The estimated correlation length refers to the approximate length 
+
+along the depth of the CPT sounding for which measured CPT parameters 
+
+heavily correlated. In this context, we can reduce the input size of the
+
+ simulations if we do not have to consider all data points close to each
+
+ other, without greatly affecting the accuracy of simulations since data
+
+ points within the correlation length are greatly correlated.
+For instance: with the coarse option, if your CPT soundings were 
+
+measured every centimeter, and the estimated vertical correlation length
+
+ was 10 centimeters, then a representative point is placed with 4cm 
+
+spacing, and its value is a weighted average of the CPT parameter values
+
+ in its range, considering distance to the representative point. This 
+
+adjusted CPT sounding is then used to simulate parameters in the output 
+
+space, increasing speed relative to simulating with every input point in
+
+ the CPT.
+As you select a smaller multiple of the correlation length, more 
+
+representative points are created to simulate, increasing the simulation
+
+ time.
+This also affects the output space in which CPT points are simulated.
+
+ Simulated CPTs are created with measurements at the representative 
+
+points created in the input space.
+If you select multiple parameters, the output space has a number of 
+
+points simulated equal to the CPT with the largest number of simulated 
+
+points in the input space. This is a function of the estimated 
+
+correlation length per parameter, as well as the selected option. This 
+
+affects all simulated CPTs in the output space, so has a great effect on
+
+ simulation runtime.
+Depth Cut Off: Minimum, Maximum, User-Defined
+Simulation results are of best quality when simulating at depths 
+
+reached by known CPTs in the space. This means that the algorithm is 
+
+more uncertain when simulating at depths deeper than that reached by 
+
+CPTs in the simulated input space.
+Since simulations which reach deeper depths require more 
+
+representative points, the simulation compute time is proportional to 
+
+the depth of the simulation, with deeper simulations requiring more 
+
+compute time. For area computations, this affects all simulated CPT 
+
+locations, greatly affecting runtime.As CPTs in your project may be drilled to different depths, this option 
+
+lets you adjust the shape of the output space with respect to how deep 
+
+the output simulations go.
+The options adjust the space as follows:
+Minimum-> The output space has simulated points up to the shallowest depth reached by a CPT in the input space.
+Maximum-> The output space has simulated points up to the deepest depth reached by a CPT in the input space
+User-Defined-> The output space has simulated points up to the 
+
+user defined depth in meters, limited by the maximum depth of a CPT in 
+
+the input space.
+For users who select the Schmertmann empirical method, only depths up
+
+ to 4 times the foundation width of the simulated load are relevant to 
+
+the settlement computation:
+
+Thus simulation output is limited to this depth as well, to reduce 
+
+runtime for information which is not relevant to settlement computation.
+Unit Weight
+This option pertains to whether a unit weight is to be derived from 
+
+simulated fs and u2, or if the user wishes for a soil-wide estimation to
+
+ be used. If this option is checked and a value input, user-defined unit
+
+ weight will be applied throughout all the simulated CPT locations.
+If the option is unchecked, fs and u2 will be simulated along with 
+
+qc, and used to derive the estimated soil unit weight at each layer in 
+
+each simulated CPT location, varying with the simulated parameters.
+Since simulating soil unit weight requires simulated 2 more 
+
+parameters for each output point at all simulated CPT locations, 
+
+unchecking this option increases the simulation time.
+To compute simulated unit weight, all non-CPT parameters (atmospheric
+
+ pressure, unit weight of water, net area ratio) are taken from the 
+
+project settings and parameters are computed at each output simulated 
+
+location to determine the estimated unit weight Î³:
+More information on the non-CPT parameters can be found in theSettle3 CPT Theory Manual.
+Unlock instant, expert engineering insights right now, 24/7 with RSInsight.
+Founded in 1996, Rocscience is a world leader in developing 2D and 3D software for civil, mining, and geotechnical engineers. As engineers ourselves, we know the importance of having reliable and easy-to-use software. Thatâs why we constantly develop and refine our programs to make expert solutions that work for you.
+Slope Stability
+Excavation Design
+Settlement & Foundation
+All Products
+Plans & Licenses
+Pricing Table
+Academic Bundle
+Free Trial
+Resources
+User Guides
+Hoek's Corner
+Training
+RocNews
+Program Downloads
+Install & Activate
+License Support
+Support Policy
+Get Support
+Company
+Careers
+Contact Us
+DIANA
+3GSM
+2Si

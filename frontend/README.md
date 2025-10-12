@@ -1,119 +1,36 @@
-# Rocscience AI Assistant Frontend
+This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-A modern React/Next.js frontend for the Rocscience Geotechnical AI Assistant, built with Assistant UI components.
+## Getting Started
 
-## Features
+First, run the development server:
 
-- **Modern Chat Interface**: Clean, responsive chat UI similar to ChatGPT
-- **Source Display**: Shows the sources and references used by the AI in its responses
-- **Tool Call Visualization**: Displays calculation results and tool usage
-- **Real-time Communication**: Connects to your FastAPI backend
-- **Responsive Design**: Works on desktop and mobile devices
-
-## Setup
-
-### Prerequisites
-
-- Node.js 18+ 
-- Your FastAPI backend running on http://localhost:8000
-
-### Installation
-
-1. Navigate to the frontend directory:
 ```bash
-cd frontend
+npm run dev
+# or
+yarn dev
+# or
+pnpm dev
+# or
+bun dev
 ```
 
-2. Install dependencies:
-```bash
-npm install
-```
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-3. Create environment file (already exists):
-```bash
-# .env.local already contains:
-FASTAPI_BASE_URL=http://localhost:8000
-NEXT_PUBLIC_FASTAPI_BASE_URL=http://localhost:8000
-```
+You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
-4. Start the development server:
-```bash
-npx next dev
-```
+This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
-The frontend will be available at http://localhost:3000
+## Learn More
 
-## Key Components
+To learn more about Next.js, take a look at the following resources:
 
-### Chat Component (`/components/Chat.tsx`)
-- Main chat interface with streaming responses
-- Shows typing indicators and loading states
-- Handles message history and timestamps
+- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
+- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
 
-### MessageSourceDisplay Component (`/components/MessageSourceDisplay.tsx`)
-- **Expandable source viewer** - Click the sources button to see:
-  - Document sources with relevance scores
-  - Tool calls and calculation results
-  - Links to original web sources
-- Color-coded by source type (documents vs tools)
+You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
 
-### Header Component (`/components/Header.tsx`)
-- Application branding and status
-- Settings panel (expandable)
+## Deploy on Vercel
 
-## API Integration
+The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
-The frontend connects to your FastAPI backend through `/api/chat/route.ts`:
-- Converts chat messages to FastAPI format
-- Handles streaming responses
-- Processes source metadata for the source display feature
-
-## Usage
-
-1. **Ask Questions**: Type in the chat input (supports multi-line with Shift+Enter)
-2. **View Sources**: Click "Sources (N)" below AI responses to see:
-   - 📄 Document sources with relevance scores
-   - 🟢 Tool calls and calculations
-   - 🔗 Links to original web content
-3. **Session Context**: Messages maintain context throughout the conversation
-
-## Architecture
-
-```
-Frontend (Next.js) → API Route → FastAPI Backend
-     ↓                 ↓              ↓
-   Chat UI         Format/Stream    AI Agent
-     ↓                 ↓              ↓  
-Source Display ← Response Parser ← RAG + Tools
-```
-
-## Development
-
-Start both servers:
-1. **FastAPI Backend**: `uvicorn app:app --reload` (port 8000)
-2. **Frontend**: `npx next dev` (port 3000)
-
-### File Structure
-```
-src/
-├── app/
-│   ├── api/chat/route.ts    # FastAPI integration
-│   └── page.tsx             # Main page
-├── components/
-│   ├── Chat.tsx             # Main chat component  
-│   ├── Header.tsx           # App header
-│   └── MessageSourceDisplay.tsx # Source viewer
-└── .env.local               # Environment config
-```
-
-## Troubleshooting
-
-**Backend Connection**: Ensure FastAPI is running on port 8000
-**CORS Issues**: Your FastAPI should allow origin http://localhost:3000
-**Streaming**: Check browser dev tools network tab for API response issues
-
-## Production
-
-1. Build: `npm run build`  
-2. Start: `npm start`
-3. Update `.env.local` with production API URL
+Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.

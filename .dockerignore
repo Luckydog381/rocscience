@@ -1,0 +1,108 @@
+# Docker ignore file
+# Exclude files and directories from Docker build context
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node.js
+node_modules/
+.next/
+.vercel/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Git
+.git/
+.gitignore
+
+# Environment (don't copy, will be provided via docker-compose)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Database (will be mounted as volume)
+*.db
+*.sqlite
+*.db-journal
+
+# Logs
+*.log
+logs/
+
+# Documentation
+DOCKER_README.md
+QUICK_START.md
+
+# Archives
+archive/
+
+# Evaluation
+evaluation/
+
+# Tests
+tests/
+*.test.js
+*.spec.js
+test_*.py
+
+# Jupyter
+*.ipynb
+.ipynb_checkpoints/
+
+# Docker
+docker-compose*.yml
+Dockerfile*
+.dockerignore
+
+# Build artifacts
+build/
+dist/
+*.egg
+
+# Temporary files
+temp/
+tmp/
+*.tmp
+
+# Data files (will be mounted as volumes)
+data/
+
+# Frontend build
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/dist/
+
+# Conda
+.conda/
+
+# Other
+utils/
+viettel.json
+viettel.weights.h5
+train.ipynb

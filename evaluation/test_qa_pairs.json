@@ -1,0 +1,58 @@
+[
+    {
+        "id": 1,
+        "question": "What is CPT analysis and how is it used in Settle3?",
+        "expected_answer": "CPT analysis in Settle3",
+        "expected_sources": ["CPT_Analysis.htm", "settle3d"],
+        "keywords": ["CPT", "cone penetration", "settlement", "analysis"]
+    },
+    {
+        "id": 2,
+        "question": "How does liquefaction analysis work in geotechnical engineering?",
+        "expected_answer": "liquefaction analysis",
+        "expected_sources": ["Liquefaction_Analysis.htm", "settle3d"],
+        "keywords": ["liquefaction", "soil", "earthquake", "analysis"]
+    },
+    {
+        "id": 3,
+        "question": "What are the main features of Settle3 software?",
+        "expected_answer": "Settle3 features",
+        "expected_sources": ["settle3d", "help"],
+        "keywords": ["Settle3", "features", "settlement", "software"]
+    },
+    {
+        "id": 4,
+        "question": "How do you calculate bearing capacity using Terzaghi method?",
+        "expected_answer": "bearing capacity factors",
+        "expected_sources": ["bearing", "terzaghi"],
+        "keywords": ["bearing capacity", "Terzaghi", "Nq", "Nr", "Nc"]
+    },
+    {
+        "id": 5,
+        "question": "What is immediate settlement and how is it calculated?",
+        "expected_answer": "immediate settlement calculation",
+        "expected_sources": ["settlement", "elastic"],
+        "keywords": ["immediate settlement", "elastic", "Young's modulus", "load"]
+    },
+    {
+        "id": 6,
+        "question": "What parameters are needed for CPT-based settlement analysis?",
+        "expected_answer": "CPT parameters",
+        "expected_sources": ["CPT_Analysis.htm"],
+        "keywords": ["CPT", "parameters", "settlement", "cone resistance"]
+    },
+    {
+        "id": 7,
+        "question": "How do you interpret liquefaction potential from soil data?",
+        "expected_answer": "liquefaction potential",
+        "expected_sources": ["Liquefaction_Analysis.htm"],
+        "keywords": ["liquefaction potential", "soil data", "interpretation"]
+    },
+    {
+        "id": 8,
+        "question": "What are the bearing capacity factors for a friction angle of 30 degrees?",
+        "expected_answer": "Nc=30.14, Nq=18.40, Nr=22.40",
+        "expected_sources": ["terzaghi", "bearing"],
+        "keywords": ["bearing capacity factors", "30 degrees", "Nc", "Nq", "Nr"]
+    }
+]

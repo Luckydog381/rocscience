@@ -1,0 +1,42 @@
+version: '3.8'
+
+services:
+  # Single unified service with both backend and frontend
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: rocsience_app
+    ports:
+      - "3000:3000"  # Frontend
+      - "8000:8000"  # Backend
+    volumes:
+      - ./data:/app/data
+      - ./temp:/app/temp
+      - ./app.db:/app/app.db
+    environment:
+      - PYTHONUNBUFFERED=1
+      - NODE_ENV=production
+      - GOOGLE_API_KEY=${GOOGLE_API_KEY}
+      - QDRANT_URL=${QDRANT_URL}
+      - QDRANT_API_KEY=${QDRANT_API_KEY}
+      - QDRANT_COLLECTION_NAME=${QDRANT_COLLECTION_NAME:-documents}
+      - EMBEDDING_MODEL=${EMBEDDING_MODEL:-models/embedding-001}
+      - LLM_MODEL=${LLM_MODEL:-gemini-2.5-flash}
+      - VECTOR_SIZE=${VECTOR_SIZE:-768}
+      - SPARSE_MODEL_NAME=${SPARSE_MODEL_NAME:-Qdrant/bm25}
+      - RAG_TOP_K=${RAG_TOP_K:-3}
+      - NEXT_PUBLIC_API_BASE=http://localhost:8000
+    networks:
+      - rocsience_network
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/docs"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+
+networks:
+  rocsience_network:
+    driver: bridge
